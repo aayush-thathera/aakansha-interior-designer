@@ -7,7 +7,7 @@ export interface LocalPage {
 export const localPages: LocalPage[] = [
   {
     path: '/interior-designer-jaipur', label: 'Interior designer in Jaipur', topic: 'planning-and-budget',
-    title: 'Interior Designer in Jaipur | Aakansha Interiors', description: 'Aakansha designs homes, villas, apartments and shops in Jaipur: layout, materials, lighting, furniture and site coordination. Start with a message on WhatsApp.',
+    title: 'Interior Designer in Jaipur for Homes | Aakansha', description: 'Aakansha designs homes, villas, apartments and shops in Jaipur: layout, materials, lighting, furniture and site coordination. Start with a message on WhatsApp.',
     h1: 'Interior designer in Jaipur', lead: 'Homes planned for Jaipur’s light, heat and dust, and for the way your family really lives.', ask: 'interior design for my home in Jaipur',
     image: { src: 'res-cover', alt: 'Living room with a classic bust and a tufted sofa' },
     parts: [
@@ -17,20 +17,20 @@ export const localPages: LocalPage[] = [
       { h: 'How it begins', p: ['Send a floor plan or a few phone photographs on WhatsApp, with your area and the date you hope to move in. We reply with questions, then agree the scope and the cost in writing before any drawing starts.'] },
     ],
     faq: [
-      ['How much does an interior designer in Jaipur charge?', 'It depends on the area, the number of rooms and whether you need drawings only or site work too. Ask for a written scope before you compare two prices, because they rarely include the same things.'],
+      ['What are an interior designer’s fees in Jaipur?', 'It depends on the area, the number of rooms and whether you need drawings only or site work too. Ask for a written scope before you compare two prices, because they rarely include the same things.'],
       ['When should I call a designer for a new flat?', 'Before the electrician starts. Moving a switch on a drawing costs nothing; moving it after plaster costs money and dust.'],
       ['Can I use my old furniture?', 'Yes. Send its measurements with the floor plan. Solid timber pieces are often worth polishing or covering again.'],
     ],
   },
   {
     path: '/modular-kitchen-jaipur', label: 'Modular kitchen in Jaipur', topic: 'kitchens',
-    title: 'Modular Kitchen in Jaipur | Design by Aakansha', description: 'Modular kitchen design in Jaipur: straight, L-shaped, U-shaped, parallel and island layouts, with heights, materials and storage planned around your cooking.',
+    title: 'Modular Kitchen in Jaipur: Design and Price Guide', description: 'Modular kitchen design in Jaipur: straight, L, U, parallel and island layouts, the right heights and materials, and what decides the price.',
     h1: 'Modular kitchen in Jaipur', lead: 'A kitchen measured to your walls and your height, in materials that can take heat, oil and hard water.', ask: 'a modular kitchen in Jaipur',
     image: { src: 'svc-kitchen', alt: 'Timber kitchen with a marble splashback' },
     parts: [
       { h: 'Choose the layout by the room', p: ['The room usually decides the layout. Measure it before you fall for a photograph.'], list: ['Straight: one wall, for studios and open rooms', 'L-shaped: one corner, comfortable in most flats', 'Parallel: two runs with about 100 to 120 cm between them', 'U-shaped: the most counter, for rooms at least 240 cm wide', 'Island: only when 90 cm or more stays free on every side'] },
       { h: 'Materials for a Jaipur kitchen', p: ['Water in many parts of the city is hard. It leaves white marks on dark, polished counters and on black taps, so lighter stone and brushed fittings look clean for longer.', 'Granite and quartz both suit daily Indian cooking. Marble is beautiful but stains with haldi and lemon; keep it for the splashback or a baking corner. Under the sink, ask for boiling-water-proof plywood.'] },
-      { h: 'What decides the cost', p: ['Two kitchens of the same size can differ widely in price. These are the reasons.'], list: ['Cabinet board and its grade', 'Shutter finish: laminate, acrylic, lacquer or veneer', 'Hardware: number of drawers, tall units and corner fittings', 'Counter stone and its edge', 'Chimney, hob and built-in appliances'] },
+      { h: 'What decides the price', p: ['Kitchens are quoted by the running foot or by the square foot of cabinet front. Ask which one, and whether the counter, chimney, tiles and taps are included. Then compare these.'], list: ['Cabinet board and its grade', 'Shutter finish: laminate, acrylic, lacquer or veneer', 'Hardware: number of drawers, tall units and corner fittings', 'Counter stone and its edge', 'Chimney, hob and built-in appliances'] },
       { h: 'Before you order', p: ['Decide where water, gas and power will come before tiles go up. Keep a separate point for the water purifier, mixer and fridge, and put the chimney duct on the shortest route outside.'] },
     ],
     faq: [
@@ -41,7 +41,7 @@ export const localPages: LocalPage[] = [
   },
   {
     path: '/villa-interior-design-jaipur', label: 'Villa interiors in Jaipur', topic: 'villas-and-shops',
-    title: 'Villa Interior Design in Jaipur | Aakansha', description: 'Villa and independent house interiors in Jaipur. Stairs, double-height rooms, courtyards, stone, lighting and furniture planned as one home.',
+    title: 'Villa Interior Designer in Jaipur | Aakansha', description: 'Villa and independent house interiors in Jaipur. Stairs, double-height rooms, courtyards, stone, lighting and furniture planned as one home.',
     h1: 'Villa interior design in Jaipur', lead: 'A large house needs a few strong ideas, carried through from the gate to the terrace.', ask: 'villa interior design in Jaipur',
     image: { src: 'villa-wide', alt: 'Villa living room with several sofas' },
     parts: [
@@ -54,6 +54,58 @@ export const localPages: LocalPage[] = [
       ['When should villa interiors start?', 'Ideally before the brickwork. If the house is already built, start before wiring and flooring.'],
       ['Should every floor have the same flooring?', 'Use one stone for halls and stairs. Bedrooms can change to timber or another stone behind a neat threshold.'],
       ['Can the work be done in stages?', 'Yes. Finish wiring, plumbing, floors and wardrobes throughout, then furnish floor by floor.'],
+    ],
+  },
+  {
+    path: '/interior-design-cost-jaipur', label: 'Interior design cost in Jaipur', topic: 'planning-and-budget',
+    title: 'Interior Design Cost in Jaipur: How Prices Work', description: 'What decides interior designer fees and the price of a 2 or 3 BHK interior in Jaipur, how quotes are measured, and what to check before you pay an advance.',
+    h1: 'Interior design cost in Jaipur', lead: 'Why two quotes for the same flat can be lakhs apart, and how to read them.', ask: 'the cost of interiors for my home in Jaipur',
+    image: { src: 'svc-planning', alt: 'Architectural drawings with pencils and a ruler' },
+    parts: [
+      { h: 'Two separate costs', p: ['There is the designer’s fee, and there is the work itself: carpentry, stone, electrical, paint and furniture. Ask for them on separate lines. When someone says the design is free, its cost is usually inside the carpentry rate.'] },
+      { h: 'How designers charge', p: ['You will hear one of these four in Jaipur.'], list: ['A rate per square foot of the home', 'A fixed fee for drawings', 'A percentage of the total work', 'A turnkey price that includes everything'] },
+      { h: 'What moves the price of a 2 or 3 BHK', p: ['Bedrooms are not the real measure. Carpentry is, so count wardrobes, kitchen units, beds and panelling first.'], list: ['Square feet of wardrobe and cabinet fronts', 'Plywood grade and the finish on it', 'False ceiling: whole house or two rooms', 'New flooring, or keeping the builder’s tiles', 'Air conditioning and rewiring', 'Loose furniture, curtains and lights, which many quotes leave out'] },
+      { h: 'Reading a quote', p: ['Each item needs a size, a material, a brand and a rate. “Wardrobe, premium quality” tells you nothing. “Wardrobe, 7 by 8 feet, BWR ply, 1 mm laminate, soft-close hinges” can be compared.', 'Tie payments to finished stages, and keep a tenth of the budget aside. Old walls always hide something.'] },
+      { h: 'Where to spend and where to save', p: ['Spend on plywood, hinges, wiring and waterproofing. You cannot change them later without breaking things. Save on wall panels, decorative ceilings and anything you saw only in a photograph.'] },
+    ],
+    faq: [
+      ['What will my 3 BHK cost?', 'Nobody can say honestly without the floor plan and a list of what you need. Send both on WhatsApp. If you have a limit, say it at the start and the design can be cut to fit.'],
+      ['Is turnkey cheaper?', 'Rarely cheaper, usually simpler. You pay for one person to be responsible for everybody’s mistakes.'],
+      ['Can I do the interiors in parts?', 'Yes. Finish wiring, kitchen, wardrobes and bathrooms before moving in. The rest can follow over a year.'],
+    ],
+  },
+  {
+    path: '/office-interior-designer-jaipur', label: 'Office interiors in Jaipur', topic: 'villas-and-shops',
+    title: 'Office Interior Designer in Jaipur | Aakansha', description: 'Office, clinic, showroom and studio interiors in Jaipur. Seating plans, meeting rooms, lighting, sound and storage planned before the furniture is ordered.',
+    h1: 'Office interior designer in Jaipur', lead: 'Offices, clinics, studios and showrooms where people can hear, see and find things.', ask: 'office interiors in Jaipur',
+    image: { src: 'com-wide', alt: 'Lobby with timber walls and designer furniture' },
+    parts: [
+      { h: 'Count people before desks', p: ['How many come in on your busiest day, and how many are on calls at once? Those two numbers decide the plan. Many offices have too many desks and nowhere to make a phone call.'] },
+      { h: 'What we plan first', p: ['These are difficult to change after handover.'], list: ['Power and data points at every seat', 'Air conditioning zones, so one corner does not freeze', 'A small closed room for calls', 'Pantry, server and store, kept off the main floor', 'Where visitors wait and what they see'] },
+      { h: 'Heat, glare and noise', p: ['West-facing glass is common in newer Jaipur buildings, and it makes screens unreadable after lunch. Blinds or film come before furniture. For noise, carpet tiles, curtains and a few fabric panels do more than glass partitions.'] },
+      { h: 'Shops and showrooms', p: ['A jewellery or textile showroom depends on light. Colours should look the same inside as they do on the street, so we choose lamps by their colour accuracy, then place the counters.'] },
+    ],
+    faq: [
+      ['Can work happen while the office runs?', 'Yes, floor by floor or at night. It takes longer, so decide this before you ask for a price.'],
+      ['How much space does each person need?', 'Around 50 to 70 square feet each, including passages and meeting space, is a comfortable starting point.'],
+      ['Do you design clinics?', 'Yes. Clinics need washable surfaces, a private consulting room and a waiting area that does not face the treatment door.'],
+    ],
+  },
+  {
+    path: '/modular-wardrobe-jaipur', label: 'Modular wardrobes in Jaipur', topic: 'bedrooms',
+    title: 'Modular Wardrobe in Jaipur | Sizes, Doors, Finish', description: 'Modular wardrobe design in Jaipur: sliding or hinged doors, correct depth and heights, lofts, saree and quilt storage, and finishes that hide dust.',
+    h1: 'Modular wardrobes in Jaipur', lead: 'Built around what you own: sarees, suits, quilts, suitcases and the things nobody has a place for.', ask: 'a modular wardrobe in Jaipur',
+    image: { src: 'sig-wardrobe', alt: 'Walk-in wardrobe with a mirror and a stool' },
+    parts: [
+      { h: 'Measure your clothes', p: ['Before you look at finishes, count. How much hangs long, how much hangs short, how much is folded? Most wardrobes fail because they are divided equally and nobody’s clothes are.'] },
+      { h: 'Sizes that work', p: ['Use these as a starting point.'], list: ['Depth: 24 inches for hinged doors, about 27 for sliding', 'Long hanging: 60 to 64 inches for sarees on hangers, dresses and coats', 'Short hanging: 40 inches, so two rails fit one above the other', 'Shelves: 12 to 14 inches apart, or piles fall over', 'Loft: to the ceiling, for quilts and suitcases'] },
+      { h: 'Sliding or hinged', p: ['Hinged doors let you see everything and cost less to repair. Choose sliding when there is less than about 30 inches between the bed and the wardrobe. The tracks collect dust here, so ask for a lower track that can be vacuumed.'] },
+      { h: 'Finishes and dust', p: ['Matt laminate in a middle tone is the easiest to live with. Dark gloss shows every fingerprint and the dust of a single day. If you like glass, use fluted or tinted glass on one door, not all of them.'] },
+    ],
+    faq: [
+      ['Plywood or MDF?', 'BWR-grade plywood for the body, since it holds screws better and copes with the monsoon. MDF is fine for painted or grooved shutters.'],
+      ['Is aluminium or PVC a good idea?', 'Both resist termites and damp, so they suit a utility or a ground-floor store. In a bedroom most people prefer the feel of laminate on ply.'],
+      ['Can the wardrobe go on an outside wall?', 'Yes, if the wall is dry. Leave a small gap behind it and check for damp first.'],
     ],
   },
 ]
