@@ -11,6 +11,7 @@ async function write(path, file) {
   titles.add(r.title); texts.add(r.description)
   const found = file !== 'dist/404.html'
   const head = [`<title>${esc(r.title)}</title>`, m('name', 'description', r.description), m('name', 'robots', r.index ? 'index, follow, max-image-preview:large' : 'noindex, follow'), found ? `<link rel="canonical" href="${u}" />` : '',
+    path === '/' && site.googleVerification ? m('name', 'google-site-verification', site.googleVerification) : '',
     m('property', 'og:site_name', 'Aakansha Interiors'), m('property', 'og:type', path.startsWith('/journal/') ? 'article' : 'website'), m('property', 'og:title', r.title), m('property', 'og:description', r.description), found ? m('property', 'og:url', u) : '', m('property', 'og:image', r.image), m('name', 'twitter:card', 'summary_large_image'),
     r.schema.length ? `<script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': r.schema }).replace(/</g, '\\u003c')}</script>` : ''].filter(Boolean).join('\n    ')
   fs.mkdirSync(dirname(file), { recursive: true })
