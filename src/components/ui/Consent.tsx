@@ -1,9 +1,11 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { needsConsent, setConsent } from '../../utils/analytics'
 
 /** Appears only when analytics has been configured and the visitor has not answered yet. */
 export function Consent() {
-  const [show, set] = useState(needsConsent)
+  const [show, set] = useState(false)
+  // Asked after the page has settled, so it is never part of the built HTML or in the way of the first view.
+  useEffect(() => { const id = window.setTimeout(() => set(needsConsent()), 1500); return () => clearTimeout(id) }, [])
   if (!show) return null
   const answer = (yes: boolean) => { setConsent(yes); set(false) }
   return (

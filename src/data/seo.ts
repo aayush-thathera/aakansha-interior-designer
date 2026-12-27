@@ -7,7 +7,7 @@ export interface Head { title: string; description: string; index: boolean; imag
 const url = (p: string) => site.url + (p === '/' ? '/' : p)
 const person = { '@type': 'Person', '@id': url('/#aakansha'), name: 'Aakansha', jobTitle: 'Interior designer', url: url('/studio') }
 const business = {
-  '@type': 'ProfessionalService', '@id': url('/#studio'), name: 'Aakansha Interiors', alternateName: ['AAKANSHA', 'Aakansha Interior Designer'], url: url('/'), telephone: `+${site.whatsapp}`,
+  '@type': 'ProfessionalService', '@id': url('/#studio'), name: 'Aakansha Interiors', alternateName: ['AAKANSHA', 'Aakansha Interior Designer', 'Akansha Interior Designer'], url: url('/'), telephone: `+${site.whatsapp}`,
   image: url('/hero/land-day-1200.webp'), logo: url('/favicon.svg'), description: 'Interior design for homes, villas, apartments, modular kitchens and shops in Jaipur.',
   founder: { '@id': person['@id'] }, areaServed: { '@type': 'City', name: 'Jaipur', containedInPlace: { '@type': 'State', name: 'Rajasthan' } },
 }
@@ -22,6 +22,8 @@ const fixed: Record<string, [string, string, boolean?]> = {
   '/journal': ['Interior Design Ideas and Guides | Aakansha', `${articles.length} short, practical guides for Indian homes: kitchens, bedrooms, colour, lighting, materials, storage, budgets and more.`],
   '/credits': ['Image credits and privacy | Aakansha', 'Photograph credits and privacy information for this website.', false],
 }
+/** Guides for seaside homes stay readable but are not offered to search engines: this studio works in Jaipur. */
+const away = new Set(['beach-house-interiors', 'metals-in-humid-cities', 'homes-in-humid-coastal-cities'])
 /** Title, description and structured data for one address. Used while building every page and when moving between pages. */
 export function head(path: string, parts: Part[] | null = null): Head {
   const image = url('/hero/land-day-1200.webp'), f = fixed[path]
@@ -31,7 +33,7 @@ export function head(path: string, parts: Part[] | null = null): Head {
   const [, section, slug] = path.split('/'), a = section === 'journal' ? articleBySlug(slug) : undefined
   if (a) {
     const description = summary(parts) || topics.find((t) => t.id === a.topic)!.line, img = url(`/images/${a.shot.src}.webp`)
-    return { title: a.title.length > 48 ? a.title : `${a.title} | Aakansha`, description, index: true, image: img, schema: [{ '@type': 'Article', headline: a.title, description, image: img, datePublished: '2026-12-27', author: person, publisher: { '@id': business['@id'] }, mainEntityOfPage: url(path) }, business, crumbs(['Journal', '/journal'], [a.title, path])] }
+    return { title: a.title.length > 48 ? a.title : `${a.title} | Aakansha`, description, index: !away.has(a.slug), image: img, schema: [{ '@type': 'Article', headline: a.title, description, image: img, datePublished: '2026-12-27', author: person, publisher: { '@id': business['@id'] }, mainEntityOfPage: url(path) }, business, crumbs(['Journal', '/journal'], [a.title, path])] }
   }
   const p = section === 'projects' ? projects.find((x) => x.slug === slug) : undefined
   // Sample projects stay out of Google until real ones replace them.

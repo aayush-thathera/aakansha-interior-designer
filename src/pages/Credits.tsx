@@ -17,7 +17,7 @@ export default function Credits() {
       <section className="lg:col-span-5">
         <h2 className="h2">Privacy</h2>
         <p className="muted mt-6">The enquiry form opens WhatsApp with what you typed. This website does not store it, and nothing is delivered until you press send there.</p>
-        <p className="muted mt-4">{analyticsConfigured ? 'With your permission we count page visits and a few actions, such as opening a project. We never record your screen or store what you type.' : 'This website does not measure visits and sets no tracking cookies.'}</p>
+        <p className="muted mt-4">{analyticsConfigured ? 'With your permission we count page visits and a few actions, such as opening a project or WhatsApp, using Google Analytics. We never record your screen or store what you type.' : 'This website does not measure visits and sets no tracking cookies.'}</p>
         {analyticsConfigured && <button type="button" className="btn btn-line mt-6" onClick={() => { setConsent(false); setOff(true) }}>{off ? 'Counting is off from your next visit' : 'Do not count my visits'}</button>}
       </section>
     </div>
