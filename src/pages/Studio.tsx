@@ -29,7 +29,7 @@ export default function Studio() {
       </section>
       <Materials />
       <Process />
-      <section className="wrap border-t rule py-section"><h2 className="h3">Aakansha or Akansha?</h2><p className="muted mt-3 max-w-[52ch]">Aakansha, with a double A. If you searched for Akansha interior designer in Jaipur and landed here, you are in the right place.</p></section>
+      <section className="wrap border-t rule py-section"><h2 className="h3">Aakansha, Akansha or Aakasha?</h2><p className="muted mt-3 max-w-[52ch]">The name is written Aakansha, with a double A and an n. People also type Akansha or Aakasha. If you were looking for the interior designer in Jaipur or Bhilwara, you are in the right place.</p></section>
       <Closing />
     </>
   )

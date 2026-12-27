@@ -21,7 +21,7 @@ export default function Home() {
         <div className="flex flex-col lg:col-span-6">
           <h2 id="intro-title" className="h2 max-w-[7em]">An Expression of Timeless Living.</h2>
           <Reveal className="mt-8 max-w-[44ch] lg:mt-12">
-            <p className="lead">AAKANSHA is an interior design studio in Jaipur for flats, villas, kitchens and shops.</p>
+            <p className="lead">AAKANSHA is an interior design studio for flats, villas, kitchens and shops in Jaipur and Bhilwara.</p>
             <p className="muted mt-5">We start with a floor plan and a tape measure, and ask where the sun comes in. Then we ask what annoys you about the house you live in now. That second answer usually decides more of the design than any reference picture.</p>
             <Link to="/studio" viewTransition className="link mt-4"><span>About the studio</span></Link>
           </Reveal>

@@ -11,7 +11,7 @@ const sides = [
   { id: 'west', name: 'West', when: 'Hot from two until sunset', text: 'The hard one. From April the wall itself heats up and gives that heat back at night. Shade the window from outside, keep the bed off this wall and avoid dark curtains.', read: ['/journal/west-facing-living-room-heat', 'Keeping a west-facing room cool'] },
 ]
 
-export function Sun() {
+export function Sun({ city = 'Jaipur' }: { city?: string }) {
   const [i, set] = useState(3)
   const s = sides[i]
   return (
@@ -29,7 +29,7 @@ export function Sun() {
         </Reveal>
         <div className="lg:col-span-5">
           <h2 id="sun-title" className="h2 max-w-[9em]">Which way does your window face?</h2>
-          <p className="muted mt-6 max-w-[42ch]">In Jaipur this matters more than the paint colour. Stand at the window, check the compass on your phone, then choose.</p>
+          <p className="muted mt-6 max-w-[42ch]">In {city} this matters more than the paint colour. Stand at the window, check the compass on your phone, then choose.</p>
           <div role="group" aria-label="Direction the window faces" className="mt-7 flex flex-wrap gap-x-7">
             {sides.map((x, n) => <button key={x.id} type="button" aria-pressed={n === i} onClick={() => { set(n); track('space_explored', { space: `sun ${x.id}` }) }} className="layout-choice layout-choice-light min-h-12">{x.name}</button>)}
           </div>
