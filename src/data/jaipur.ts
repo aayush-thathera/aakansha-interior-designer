@@ -1,7 +1,7 @@
 import type { ImageKey } from '../components/ui/Picture'
-/** Local pages. Say only what is true of Jaipur homes in general; add real local projects here once there are some. */
+/** Local pages, for Jaipur unless `city` says otherwise. Say only what is true of homes there in general; add real local projects here once there are some. */
 export interface LocalPage {
-  path: string; label: string; title: string; description: string; h1: string; lead: string; ask: string; topic: string
+  path: string; label: string; title: string; description: string; h1: string; lead: string; ask: string; topic: string; city?: 'Bhilwara'
   image: { src: ImageKey; alt: string }; parts: { h: string; p: string[]; list?: string[] }[]; faq: [string, string][]
 }
 export const localPages: LocalPage[] = [
@@ -106,6 +106,40 @@ export const localPages: LocalPage[] = [
       ['Plywood or MDF?', 'BWR-grade plywood for the body, since it holds screws better and copes with the monsoon. MDF is fine for painted or grooved shutters.'],
       ['Is aluminium or PVC a good idea?', 'Both resist termites and damp, so they suit a utility or a ground-floor store. In a bedroom most people prefer the feel of laminate on ply.'],
       ['Can the wardrobe go on an outside wall?', 'Yes, if the wall is dry. Leave a small gap behind it and check for damp first.'],
+    ],
+  },
+  {
+    path: '/interior-designer-bhilwara', label: 'Interior designer in Bhilwara', topic: 'planning-and-budget', city: 'Bhilwara',
+    title: 'Bhilwara Interiors | Interior Designer Aakansha', description: 'Bhilwara interiors by Aakansha, interior designer for homes, bungalows, flats, textile showrooms and offices. Send your floor plan on WhatsApp to begin.',
+    h1: 'Interior designer in Bhilwara', lead: 'Houses, showrooms and offices in the textile city, planned on paper before anyone starts cutting wood.', ask: 'interior design in Bhilwara',
+    image: { src: 'sig-living', alt: 'Living room with a cream sofa and low tables' },
+    parts: [
+      { h: 'Bhilwara interiors for homes on their own plots', p: ['Many families in Bhilwara build their own house and share it between two or three generations. The hard part is rarely the decoration. It is giving everyone privacy under one roof.'], list: ['A ground-floor bedroom and full bathroom for parents', 'A sitting room for visitors, away from the family lounge', 'A wardrobe plan for each couple', 'One big kitchen with a separate wash area'] },
+      { h: 'Made in this district', p: ['Bhilwara is known across India for its fabric, so curtains, bedding and upholstery can start with cloth made nearby. The district also has two things few cities can claim: sandstone from Bijolia, and phad, the long painted scrolls of Shahpura.', 'A framed phad panel on one plain wall gives a hall more character than any ready-made wallpaper.'] },
+      { h: 'Showroom and office interiors in Bhilwara', p: ['Fabric has to be seen in the right light. We plan showrooms around colour-accurate lamps, wide tables where a full width can be opened, and deep shelves that keep rolls off the floor. For offices beside a mill, dust and sound come first.'] },
+      { h: 'Working from a distance', p: ['Much of the design can be settled on WhatsApp and video: floor plan, photographs, layouts and samples. Site visits are fixed in advance and written into the scope, so you know how many there will be and what they cost.'] },
+    ],
+    faq: [
+      ['Do you take small jobs in Bhilwara?', 'A single room can be done as a drawing with a materials list, which your own carpenter follows. That avoids travel cost.'],
+      ['Can my local carpenter do the work?', 'Yes, if he is happy to work from drawings. We mark every size and ask for one sample shutter before the rest is made.'],
+      ['What should I send first?', 'The floor plan, a short video walking through the house, and the date you want to move in.'],
+    ],
+  },
+  {
+    path: '/modular-kitchen-bhilwara', label: 'Modular kitchen in Bhilwara', topic: 'kitchens', city: 'Bhilwara',
+    title: 'Modular Kitchen in Bhilwara | Design by Aakansha', description: 'Modular kitchen design in Bhilwara for large family kitchens: layouts, granite counters, storage for grains and steel, wash areas and what to ask a carpenter.',
+    h1: 'Modular kitchen in Bhilwara', lead: 'For families who cook fresh twice a day, store grain by the sack and still want a clear counter.', ask: 'a modular kitchen in Bhilwara',
+    image: { src: 'sig-kitchen', alt: 'Kitchen with a veined marble island' },
+    parts: [
+      { h: 'Begin with how much you store', p: ['A year’s wheat, papad, pickle jars and the big vessels for functions need a real place. If nobody asks about them, they end up on the counter.'], list: ['A ventilated store or tall unit for grain drums', 'One deep drawer for tava, kadhai and cooker', 'A high shelf for vessels used twice a year', 'A stone slab near the floor for a heavy grinder'] },
+      { h: 'Two people, one kitchen', p: ['In a joint family two or three people cook together. Keep 4 feet between counters, and place the sink away from the hob so the person washing is not in the way of the person making rotis.'] },
+      { h: 'Factory-made or carpenter-made', p: ['Factory cabinets have cleaner edges and arrive finished. A good local carpenter costs less and can fit an uneven wall. In both cases ask for boiling-water-proof ply near the sink, branded hinges, and edge tape on all four sides, including the ones you cannot see.'] },
+      { h: 'Heat and smoke', p: ['Tadka in May is hard work. A chimney ducted straight outside, a window opposite the door and an exhaust fan placed high do more than any expensive finish.'] },
+    ],
+    faq: [
+      ['Should the kitchen be open to the hall?', 'For daily frying, a sliding glass door is the safer choice. Open it when you are serving, close it when you are cooking.'],
+      ['How much counter does a big family need?', 'Try for 14 to 18 feet in total, with one clear stretch of 4 feet for rolling and cutting.'],
+      ['Can I keep my old granite?', 'Often, yes. If it is not cracked, new cabinets can be built below it. Check the height first.'],
     ],
   },
 ]
