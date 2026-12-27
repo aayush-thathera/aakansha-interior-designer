@@ -23,7 +23,7 @@ export function Footer() {
         <div className="md:col-span-6">
           <Fold as="div" className="fold-turn w-fit"><div className="fold-plane"><Monogram className="h-20 w-auto md:h-28" title="AAKANSHA monogram" /></div></Fold>
           <Wordmark className="mt-8 block text-[26px]" />
-          <p className="muted mt-4 max-w-[32ch]">Interior design for homes, villas, kitchens and shops in Jaipur.</p>
+          <p className="muted mt-4 max-w-[32ch]">Interior design for homes, villas, kitchens and shops in Jaipur and Bhilwara.</p>
         </div>
         <nav aria-label="Footer" className="md:col-span-3">
           <ul>{nav.map((n) => <li key={n.to}><Link className="navlink inline-flex min-h-12 items-center" to={n.to} viewTransition><span>{n.label}</span></Link></li>)}</ul>
