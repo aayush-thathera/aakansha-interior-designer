@@ -49,7 +49,7 @@ async function desktopFlow() {
   await p.getByRole('link', { name: /Bespoke Furniture/ }).first().click(); await p.waitForURL('**/services#bespoke-furniture'); await p.waitForTimeout(900)
   ok('service link lands on its section', await p.evaluate(() => Math.abs(document.getElementById('bespoke-furniture').getBoundingClientRect().top) < 200))
   await p.goto(base + '/nowhere'); ok('404 page', await p.getByText('This room does not exist').isVisible())
-  await p.goto(base + '/projects/nowhere'); ok('unknown project', await p.getByText('This room does not exist').isVisible())
+  await p.goto(base + '/projects/nowhere'); await p.getByText('This room does not exist').waitFor({ timeout: 5000 }).catch(() => {}); ok('unknown project', await p.getByText('This room does not exist').isVisible())
   await p.goto(base); await p.keyboard.press('Tab'); ok('skip link first', (await p.evaluate(() => document.activeElement.textContent)) === 'Skip to content')
   await p.close()
 }
