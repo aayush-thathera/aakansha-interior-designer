@@ -29,7 +29,7 @@ export function head(path: string, parts: Part[] | null = null): Head {
   const image = url('/hero/land-day-1200.webp'), f = fixed[path]
   if (f) return { title: f[0], description: f[1], index: f[2] ?? true, image, schema: path === '/' ? [{ '@type': 'WebSite', name: 'Aakansha Interiors', alternateName: 'AAKANSHA', url: url('/') }, business, person] : [business, person, crumbs([f[0].split(' | ')[0], path])] }
   const l = localPages.find((x) => x.path === path)
-  if (l) return { title: l.title, description: l.description, index: true, image: url(`/images/${l.image.src}.webp`), schema: [business, person, { '@type': 'Service', name: l.h1, description: l.description, provider: { '@id': business['@id'] }, areaServed: l.city ?? 'Jaipur' }, crumbs([l.label, path])] }
+  if (l) return { title: l.title, description: l.description, index: true, image: url(`/images/${l.image.src}.webp`), schema: [business, person, ...(l.guide ? [] : [{ '@type': 'Service', name: l.h1, description: l.description, provider: { '@id': business['@id'] }, areaServed: l.city ?? 'Jaipur' }]), crumbs([l.label, path])] }
   const [, section, slug] = path.split('/'), a = section === 'journal' ? articleBySlug(slug) : undefined
   if (a) {
     const description = summary(parts) || topics.find((t) => t.id === a.topic)!.line, img = url(`/images/${a.shot.src}.webp`)

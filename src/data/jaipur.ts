@@ -1,7 +1,7 @@
 import type { ImageKey } from '../components/ui/Picture'
 /** Local pages, for Jaipur unless `city` says otherwise. Say only what is true of homes there in general; add real local projects here once there are some. */
 export interface LocalPage {
-  path: string; label: string; title: string; description: string; h1: string; lead: string; ask: string; topic: string; city?: 'Bhilwara'
+  path: string; label: string; title: string; description: string; h1: string; lead: string; ask: string; topic: string; city?: 'Bhilwara'; guide?: true
   image: { src: ImageKey; alt: string }; parts: { h: string; p: string[]; list?: string[] }[]; faq: [string, string][]
 }
 export const localPages: LocalPage[] = [
@@ -140,6 +140,25 @@ export const localPages: LocalPage[] = [
       ['Should the kitchen be open to the hall?', 'For daily frying, a sliding glass door is the safer choice. Open it when you are serving, close it when you are cooking.'],
       ['How much counter does a big family need?', 'Try for 14 to 18 feet in total, with one clear stretch of 4 feet for rolling and cutting.'],
       ['Can I keep my old granite?', 'Often, yes. If it is not cracked, new cabinets can be built below it. Check the height first.'],
+    ],
+  },
+  {
+    path: '/best-interior-designer-jaipur-bhilwara', label: 'How to choose the best interior designer', topic: 'planning-and-budget', guide: true,
+    title: 'Best Interiors in Jaipur and Bhilwara: How to Choose', description: 'Looking for the best interior designer in Jaipur or Bhilwara? Check these things before you pay: past work, written scope, materials, visits and payment stages.',
+    h1: 'Best interiors in Jaipur and Bhilwara: how to choose a designer', lead: 'Everyone says they are the best. These are the checks that show who is right for your home, and they apply to us as well.', ask: 'choosing an interior designer for my home',
+    image: { src: 'sig-dining', alt: 'Dining room with a long table and pendant light' },
+    parts: [
+      { h: 'Best for whom?', p: ['A designer who is perfect for a hotel may be wrong for a 2 BHK. Look for someone who has worked at your size and budget, and who asks how you live before showing you pictures.', 'If the first meeting is all about colours and nobody asks who cooks or who wakes up early, keep looking.'] },
+      { h: 'Five things to check', p: ['None of these needs special knowledge.'], list: ['Photographs of finished rooms, not only computer pictures', 'One past client you can phone', 'A sample quote, to see how much detail it gives', 'Who will visit the site, and how often', 'How they reply when you say a price is too high'] },
+      { h: 'Read the quote slowly', p: ['Two prices can only be compared when they include the same things. The cheaper one often leaves something out.'], list: ['Plywood grade and brand, written by name', 'Hinges and drawer channels, by brand', 'Whether paint, lights, transport and GST are included', 'What happens if you change your mind midway'] },
+      { h: 'Pay in stages', p: ['Link every payment to work you can see: drawings approved, material on site, cabinets fixed, final cleaning. Keep a part until the small faults are repaired. Be careful with anyone who wants most of the money at the start.'] },
+      { h: 'Interiors in Jaipur and interiors in Bhilwara', p: ['In Jaipur there are more studios and showrooms, so take your time and meet three. In Bhilwara the choice is smaller, and many families work with a designer from another city. Then settle the number of visits, the travel cost and who watches the carpenter on other days.'] },
+    ],
+    faq: [
+      ['Who is the best interior designer in Jaipur?', 'There is no single answer, and no official list. Compare three designers on finished work, a detailed quote and what past clients say, then choose the one who understood your home.'],
+      ['What do the best interiors have in common?', 'They are easy to live in. Doors open fully, switches are where your hand goes, storage fits what you own, and the rooms still look good after two years of daily use.'],
+      ['Are online ratings enough?', 'They help, but read the words and not only the stars. Reviews that mention the kind of work, the time taken and how problems were solved tell you the most.'],
+      ['Is the most expensive designer the best?', 'Not always. A higher price can mean better materials or simply a bigger office. Ask what the extra money buys.'],
     ],
   },
 ]
