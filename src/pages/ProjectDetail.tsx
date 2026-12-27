@@ -4,7 +4,6 @@ import { ChevronLeft, ChevronRight, X } from 'lucide-react'
 import { Picture } from '../components/ui/Picture'
 import { Reveal } from '../components/ui/Reveal'
 import { projects } from '../data/projects'
-import { usePageTitle } from '../hooks'
 import { track } from '../utils/analytics'
 import { NotFound } from './NotFound'
 
@@ -12,7 +11,6 @@ export default function ProjectDetail() {
   const { slug } = useParams()
   const i = projects.findIndex((p) => p.slug === slug)
   const p = projects[i]
-  usePageTitle(p ? `${p.title}, ${p.category}` : 'Project not found', p?.overview)
   const box = useRef<HTMLDialogElement>(null)
   const [shot, setShot] = useState(0)
   useEffect(() => { if (slug) track('project_viewed', { project: slug }) }, [slug])

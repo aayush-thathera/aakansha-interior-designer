@@ -30,7 +30,7 @@ export function Kitchen() {
             {layouts.map((x, n) => <button key={x.name} type="button" aria-pressed={n === i} onClick={() => { set(n); track('space_explored', { space: `kitchen ${x.name}` }) }} className="layout-choice min-h-12">{x.name}</button>)}
           </div>
           <p aria-live="polite" className="mt-6 min-h-[5em] max-w-[42ch]">{l.text}</p>
-          <a className="btn btn-solid mt-4" href={whatsappUrl(`Hello AAKANKSHA, I would like to ask about ${l.ask} modular kitchen.`)} target="_blank" rel="noreferrer" onClick={() => track('whatsapp_clicked', { place: 'kitchen' })}>Ask on WhatsApp</a>
+          <a className="btn btn-solid mt-4" href={whatsappUrl(`Hello AAKANSHA, I would like to ask about ${l.ask} modular kitchen.`)} target="_blank" rel="noreferrer" onClick={() => track('whatsapp_clicked', { place: 'kitchen' })}>Ask on WhatsApp</a>
         </div>
         <Reveal className="lg:col-span-7">
           <div className="kitchen" role="img" aria-label={`Three-dimensional plan of ${l.ask} kitchen`}>

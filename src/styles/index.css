@@ -172,3 +172,12 @@
 .layout-choice { border-bottom: 1px solid transparent; color: var(--color-taupe-light); transition: color 200ms ease-out, border-color 200ms ease-out; }
 .layout-choice[aria-pressed='true'] { color: var(--color-ivory); border-color: var(--color-gold); }
 @media (hover: hover) { .layout-choice:hover { color: var(--color-ivory); } }
+
+.prose-text > * + * { margin-top: 1.1em; }
+.prose-text > h2 { margin-top: 1.7em; }
+.prose-text ul { border-top: 1px solid color-mix(in srgb, currentColor 18%, transparent); }
+.prose-text li { padding-block: 0.6em; border-bottom: 1px solid color-mix(in srgb, currentColor 18%, transparent); }
+.topic > summary { list-style: none; }
+.topic > summary::-webkit-details-marker { display: none; }
+.topic > summary h2::after { content: '+'; margin-left: 0.5em; color: var(--color-taupe); }
+.topic[open] > summary h2::after { content: '\2212'; }

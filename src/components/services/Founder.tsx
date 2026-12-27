@@ -19,7 +19,7 @@ export function Founder({ full }: { full?: boolean }) {
         <div className="md:col-span-7">
           <h2 id="founder-title" className="h2">About {f.name}</h2>
           <p className="lead mt-6 max-w-[42ch]">Every project is guided personally, from the first conversation to the last lamp being switched on.</p>
-          <p className="muted mt-5 max-w-[52ch]">{f.biography || 'Aakanksha’s own introduction will appear here: the path into design, a way of working, and what makes a room feel right.'}</p>
+          <p className="muted mt-5 max-w-[52ch]">{f.biography || 'Aakansha’s own introduction will appear here: the path into design, a way of working, and what makes a room feel right.'}</p>
           {!full && <Link to="/studio" viewTransition className="link mt-4"><span>Meet the studio</span></Link>}
         </div>
       </div>

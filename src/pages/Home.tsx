@@ -9,11 +9,9 @@ import { Picture } from '../components/ui/Picture'
 import { Reveal } from '../components/ui/Reveal'
 import { Tilt } from '../components/ui/Tilt'
 import { projects } from '../data/projects'
-import { usePageTitle } from '../hooks'
 import { Founder } from '../components/services/Founder'
 
 export default function Home() {
-  usePageTitle('Home')
   const [a, b, c, d, e, f] = projects
   return (
     <>
@@ -22,7 +20,7 @@ export default function Home() {
         <div className="flex flex-col lg:col-span-6">
           <h2 id="intro-title" className="h2 max-w-[7em]">An Expression of Timeless Living.</h2>
           <Reveal className="mt-8 max-w-[44ch] lg:mt-12">
-            <p className="lead">AAKANKSHA is a studio for people who want their rooms to feel settled, personal and quietly certain.</p>
+            <p className="lead">AAKANSHA is an interior design studio in Jaipur for people who want their rooms to feel settled, personal and quietly certain.</p>
             <p className="muted mt-5">We begin with proportion and daylight. Then come a few honest materials, and furniture made for the way you live. What remains is a space that needs no explaining.</p>
             <Link to="/studio" viewTransition className="link mt-4"><span>About the studio</span></Link>
           </Reveal>

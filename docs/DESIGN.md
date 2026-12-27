@@ -1,4 +1,4 @@
-# AAKANKSHA design system
+# AAKANSHA design system
 
 **Idea: rooms are made of light.** Every page is quiet stone and paper; the photograph, and the way light falls on it, is the only spectacle. The hero is one real room moving from evening to day.
 

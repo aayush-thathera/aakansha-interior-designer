@@ -26,7 +26,7 @@ export function ContactForm() {
   const form = useRef<HTMLFormElement>(null)
   const result = useRef<HTMLDivElement>(null)
   const text = order.map((k) => `${labels[k]}: ${v[k]}`).join('\n')
-  const message = `Hello AAKANKSHA, I would like to talk about a space.\n\n${text}`
+  const message = `Hello AAKANSHA, I would like to talk about a space.\n\n${text}`
   const finish = (s: typeof state) => { setState(s); requestAnimationFrame(() => result.current?.focus()) }
 
   function submit(e: React.FormEvent) {

@@ -1,4 +1,4 @@
-# AAKANKSHA website
+# AAKANSHA website
 
 React, TypeScript, Vite, Tailwind CSS, Three.js with React Three Fiber, Framer Motion, Lucide.
 
