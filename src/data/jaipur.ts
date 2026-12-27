@@ -161,4 +161,68 @@ export const localPages: LocalPage[] = [
       ['Is the most expensive designer the best?', 'Not always. A higher price can mean better materials or simply a bigger office. Ask what the extra money buys.'],
     ],
   },
+  {
+    path: '/aakansha-interiors', label: 'Aakansha Interiors', topic: 'planning-and-budget', guide: true,
+    title: 'Aakansha Interiors | Jaipur and Bhilwara', description: 'Aakansha Interiors is the interior design studio of Aakansha, for homes, villas, kitchens and shops in Jaipur and Bhilwara. This is the official website.',
+    h1: 'Aakansha Interiors', lead: 'The interior design studio of Aakansha, working in Jaipur and Bhilwara. This is the official website.', ask: 'a project with Aakansha Interiors',
+    image: { src: 'studio', alt: 'Spiral stone stair seen from above, lit along its edge' },
+    parts: [
+      { h: 'What the studio does', p: ['Aakansha Interiors plans rooms from the inside out: how you move, what you store and where the light falls. Colours and furniture follow.'], list: ['Homes, flats and villas', 'Modular kitchens and wardrobes', 'Shops, showrooms and offices', 'Single rooms and one-time advice on a plan'] },
+      { h: 'Where we work', p: ['Jaipur and Bhilwara, both in Rajasthan. If your home is in another town, send a message first and ask. The answer depends on the size of the work and the travel.'] },
+      { h: 'How to reach us', p: ['There is one number, on WhatsApp: 81144 94117. Every button on this website opens the same chat. Send your floor plan or a few photographs, and say when you would like to move in.'] },
+      { h: 'Finding the right Aakansha', p: ['Aakansha is a common name and other businesses use it too. If you were given our name by a friend, check the WhatsApp number above before you pay anyone.'] },
+    ],
+    faq: [
+      ['Is it Aakansha Interior or Aakansha Interiors?', 'Both are used. The studio signs as Aakansha, and people search for it as Aakansha Interior, Aakansha Interiors or Akansha Interiors.'],
+      ['Can I ask for only one room?', 'Yes. Say which room it is and send its length, width and height.'],
+    ],
+  },
+  {
+    path: '/best-interiors-near-me', label: 'Best interiors near me', topic: 'planning-and-budget', guide: true,
+    title: 'Best Interiors Near Me in Jaipur and Bhilwara | Aakansha', description: 'Searching for the best interiors near me in Jaipur or Bhilwara? See when a nearby designer matters, what can be done on WhatsApp and what to ask first.',
+    h1: 'Best interiors near me, in Jaipur and Bhilwara', lead: 'A nearby designer helps on some days and makes no difference on others. Here is how to tell.', ask: 'an interior designer near my area',
+    image: { src: 'svc-consult', alt: 'Hand holding a fan of material samples over a sketchbook' },
+    parts: [
+      { h: 'When near really matters', p: ['Four visits are worth a designer standing in your home.'], list: ['The first measuring', 'Marking switches, pipes and lights on the wall', 'The day the cabinets arrive', 'The last check before you pay the final amount'] },
+      { h: 'When it does not', p: ['Layouts, drawings, colour choices and quotes can all be settled by message and video. A designer twenty minutes away who never sends drawings is less useful than one across the city who does.'] },
+      { h: 'Say where you are', p: ['Send your area, not only the city. Traffic, lift timings and society rules decide how the work is planned. In Jaipur a flat in Mansarovar and an old house inside the walled city need very different days on site.'] },
+      { h: 'Search results need a second look', p: ['Near me results are often ordered by distance and by advertising. Open the photographs, read the longest reviews, then message two or three designers with the same question. The quality of the reply tells you a lot.'] },
+    ],
+    faq: [
+      ['Do I have to visit an office?', 'No. Start on WhatsApp with a floor plan. A site visit is fixed once the work is clear.'],
+      ['Is there a charge for the first message?', 'No, a message costs nothing. Ask about fees for visits and drawings before you agree to them.'],
+    ],
+  },
+  {
+    path: '/home-decoration', label: 'Home decoration', topic: 'colour',
+    title: 'Home Decoration in Jaipur and Bhilwara | Aakansha', description: 'Home decoration without breaking walls: curtains, lamps, rugs, colour, art and plants for flats and houses in Jaipur and Bhilwara, and the order to buy them in.',
+    h1: 'Home decoration in Jaipur and Bhilwara', lead: 'For homes that are already built and only need to feel finished. No broken walls and no dust.', ask: 'home decoration',
+    image: { src: 'res-1', alt: 'Quiet bedroom in soft daylight' },
+    parts: [
+      { h: 'Decoration or interior design?', p: ['Interior design changes walls, wiring and cabinets. Decoration works with what is there: cloth, light, colour, furniture and art. It takes days and not months, and most of it can move with you.'] },
+      { h: 'Buy in this order', p: ['The big things set the mood. Small things cannot repair it.'], list: ['Curtains, hung high and wide', 'Two or three lamps with warm bulbs', 'A rug that reaches under the sofa', 'Paint on one wall', 'Art and plants at the end'] },
+      { h: 'Made around here', p: ['Block prints from Sanganer and Bagru, blue pottery from Jaipur and phad painting from the Bhilwara district are all made close by. Use one as the main piece in a room. Three together begin to look like a shop.'] },
+      { h: 'For festivals and weddings', p: ['Keep the room plain and change the layer on top: cushion covers, a runner, flowers and lights. Pack each set in its own box and next year takes one evening.'] },
+    ],
+    faq: [
+      ['Can one room be decorated at a time?', 'Yes, and it is the better way. Finish the hall first, since you will use it and see it most.'],
+      ['What should I send?', 'A photograph from each corner in daylight, one at night, and the size of the room.'],
+    ],
+  },
+  {
+    path: '/villa-decoration', label: 'Villa decoration', topic: 'villas-and-shops',
+    title: 'Villa Decoration Ideas for Rajasthan Homes | Aakansha', description: 'Villa decoration for large rooms: art size, rugs, lighting layers, double-height walls, courtyards and verandahs, planned for Rajasthan’s sun and dust.',
+    h1: 'Villa decoration', lead: 'Big rooms swallow small things. Decorating a villa is mostly about getting the size right.', ask: 'villa decoration',
+    image: { src: 'villa-cover', alt: 'White contemporary villa with timber soffits reflected in a long pool' },
+    parts: [
+      { h: 'Think in large pieces', p: ['A painting that filled a flat wall looks like a stamp in a villa hall. Choose one large work over nine small frames, and a rug that holds every seat of the sofa group.'] },
+      { h: 'The double-height wall', p: ['Most people leave it empty or cover all of it. Do neither. Stop the decoration at about 9 feet, where the eye rests, and let light wash the wall above.'], list: ['One tall textile or stone panel', 'A hanging light with its lowest point above 7 feet', 'A way to reach the bulbs and clean the glass'] },
+      { h: 'Verandah, courtyard and garden', p: ['These are rooms as well. Use stone, metal or treated cane, cushions that come inside, and large pots in groups of three. Keep fabric out of the direct western sun, because it fades in one summer.'] },
+      { h: 'After sunset', p: ['Villas can look dark and empty at night. Light a tree, a niche and the steps before adding more ceiling lights. The house will look bigger and feel calmer.'] },
+    ],
+    faq: [
+      ['How is this different from villa interior design?', 'Interior design covers layouts, wiring, bathrooms and built-in furniture. Decoration begins when those are done.'],
+      ['Should every room match?', 'Repeat two materials through the house, such as one wood and one stone. Let the colours change from room to room.'],
+    ],
+  },
 ]

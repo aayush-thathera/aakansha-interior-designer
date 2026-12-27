@@ -7,14 +7,14 @@ export interface Head { title: string; description: string; index: boolean; imag
 const url = (p: string) => site.url + (p === '/' ? '/' : p)
 const person = { '@type': 'Person', '@id': url('/#aakansha'), name: 'Aakansha', jobTitle: 'Interior designer', url: url('/studio') }
 const business = {
-  '@type': 'ProfessionalService', '@id': url('/#studio'), name: 'Aakansha Interiors', alternateName: ['AAKANSHA', 'Aakansha Interior Designer', 'Akansha Interior Designer', 'Aakasha Interior Designer'], url: url('/'), telephone: `+${site.whatsapp}`,
+  '@type': 'ProfessionalService', '@id': url('/#studio'), name: 'Aakansha Interiors', alternateName: ['AAKANSHA', 'Aakansha Interior', 'Akansha Interiors', 'Aakansha Interior Designer', 'Akansha Interior Designer', 'Aakasha Interior Designer'], url: url('/'), telephone: `+${site.whatsapp}`,
   image: url('/hero/land-day-1200.webp'), logo: url('/favicon.svg'), description: 'Interior design for homes, villas, apartments, modular kitchens and shops in Jaipur and Bhilwara.',
   founder: { '@id': person['@id'] }, areaServed: ['Jaipur', 'Bhilwara'].map((name) => ({ '@type': 'City', name, containedInPlace: { '@type': 'State', name: 'Rajasthan' } })),
 }
 const crumbs = (...c: [string, string][]) => ({ '@type': 'BreadcrumbList', itemListElement: [['Home', '/'] as [string, string], ...c].map(([name, p], i) => ({ '@type': 'ListItem', position: i + 1, name, item: url(p) })) })
 
 const fixed: Record<string, [string, string, boolean?]> = {
-  '/': ['Aakansha | Interior Designer in Jaipur and Bhilwara', 'Aakansha is an interior designer for homes, villas and modular kitchens in Jaipur and Bhilwara, Rajasthan. See the studio’s approach and start on WhatsApp.'],
+  '/': ['Aakansha Interiors | Interior Designer Jaipur, Bhilwara', 'Aakansha is an interior designer for homes, villas and modular kitchens in Jaipur and Bhilwara, Rajasthan. See the studio’s approach and start on WhatsApp.'],
   '/studio': ['About Aakansha, Interior Designer | Studio', 'The thinking, materials and working process behind Aakansha’s interior design studio, for homes and villas in Jaipur.'],
   '/projects': ['Interior Design Projects | Aakansha, Jaipur', 'Residences, villas, apartments, penthouses, private rooms and commercial interiors: the kinds of space Aakansha designs.'],
   '/services': ['Interior Design Services in Jaipur | Aakansha', 'Full home interiors, villas, apartments, modular kitchens, bespoke furniture, shops, turnkey work and single consultations in Jaipur.'],
