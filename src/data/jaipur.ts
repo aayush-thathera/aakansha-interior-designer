@@ -110,13 +110,13 @@ export const localPages: LocalPage[] = [
   },
   {
     path: '/interior-designer-bhilwara', label: 'Interior designer in Bhilwara', topic: 'planning-and-budget', city: 'Bhilwara',
-    title: 'Interior Designer in Bhilwara | Aakansha', description: 'Aakansha designs homes, bungalows, flats, textile showrooms and offices in Bhilwara, Rajasthan. Send your floor plan on WhatsApp to begin.',
+    title: 'Bhilwara Interiors | Interior Designer Aakansha', description: 'Bhilwara interiors by Aakansha, interior designer for homes, bungalows, flats, textile showrooms and offices. Send your floor plan on WhatsApp to begin.',
     h1: 'Interior designer in Bhilwara', lead: 'Houses, showrooms and offices in the textile city, planned on paper before anyone starts cutting wood.', ask: 'interior design in Bhilwara',
     image: { src: 'sig-living', alt: 'Living room with a cream sofa and low tables' },
     parts: [
-      { h: 'Homes on their own plots', p: ['Many families in Bhilwara build their own house and share it between two or three generations. The hard part is rarely the decoration. It is giving everyone privacy under one roof.'], list: ['A ground-floor bedroom and full bathroom for parents', 'A sitting room for visitors, away from the family lounge', 'A wardrobe plan for each couple', 'One big kitchen with a separate wash area'] },
+      { h: 'Bhilwara interiors for homes on their own plots', p: ['Many families in Bhilwara build their own house and share it between two or three generations. The hard part is rarely the decoration. It is giving everyone privacy under one roof.'], list: ['A ground-floor bedroom and full bathroom for parents', 'A sitting room for visitors, away from the family lounge', 'A wardrobe plan for each couple', 'One big kitchen with a separate wash area'] },
       { h: 'Made in this district', p: ['Bhilwara is known across India for its fabric, so curtains, bedding and upholstery can start with cloth made nearby. The district also has two things few cities can claim: sandstone from Bijolia, and phad, the long painted scrolls of Shahpura.', 'A framed phad panel on one plain wall gives a hall more character than any ready-made wallpaper.'] },
-      { h: 'Showrooms, offices and mills', p: ['Fabric has to be seen in the right light. We plan showrooms around colour-accurate lamps, wide tables where a full width can be opened, and deep shelves that keep rolls off the floor. For offices beside a mill, dust and sound come first.'] },
+      { h: 'Showroom and office interiors in Bhilwara', p: ['Fabric has to be seen in the right light. We plan showrooms around colour-accurate lamps, wide tables where a full width can be opened, and deep shelves that keep rolls off the floor. For offices beside a mill, dust and sound come first.'] },
       { h: 'Working from a distance', p: ['Much of the design can be settled on WhatsApp and video: floor plan, photographs, layouts and samples. Site visits are fixed in advance and written into the scope, so you know how many there will be and what they cost.'] },
     ],
     faq: [
