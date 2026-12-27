@@ -75,7 +75,8 @@ async function phoneFlow() {
   ok('says the visitor must press send', await p.getByText('Press send there to deliver it').isVisible())
   await p.getByRole('button', { name: 'Copy text' }).tap(); await p.waitForTimeout(200); ok('copy works', (await p.evaluate(() => navigator.clipboard.readText())).includes('Test Person'))
   await p.getByRole('button', { name: 'Edit the enquiry' }).tap(); ok('edit keeps the text', (await p.getByLabel('Full name').inputValue()) === 'Test Person')
-  await p.goto(base); await p.getByRole('button', { name: 'Island' }).tap()
+  await p.goto(base); await p.getByRole('button', { name: 'East' }).tap(); ok('sun room changes', await p.locator('.sun[data-side=east]').isVisible())
+  await p.getByRole('button', { name: 'Island' }).tap()
   ok('kitchen layout changes', (await p.locator('.unit-island[data-on]').count()) === 1 && (await p.locator('.unit-right[data-on]').count()) === 0)
   ok('kitchen asks on WhatsApp', decodeURIComponent(await p.getByRole('link', { name: 'Ask on WhatsApp' }).getAttribute('href')).includes('an island modular kitchen'))
   for (const r of ['/', '/studio', '/services', '/projects', '/contact']) {

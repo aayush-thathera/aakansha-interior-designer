@@ -3,7 +3,7 @@ import { site } from '../../data/site'
 import { Monogram } from '../ui/Monogram'
 import { Tilt } from '../ui/Tilt'
 
-/** Portrait and biography stay visible placeholders until they are filled in src/data/site.ts. */
+/** The portrait and biography come from src/data/site.ts; until then a name plate and an invitation stand in. */
 export function Founder({ full }: { full?: boolean }) {
   const f = site.founder
   return (
@@ -12,14 +12,14 @@ export function Founder({ full }: { full?: boolean }) {
         <div className="md:col-span-5">
           {f.portrait ? <img src={f.portrait} alt={`Portrait of ${f.name}`} loading="lazy" className="aspect-[4/5] w-full object-cover" /> : (
             <Tilt><div className="on-dark flex aspect-[4/5] flex-col items-center justify-center bg-night text-ivory">
-              <Monogram className="h-28 w-auto" /><p className="small muted mt-10">Portrait to be added</p>
+              <Monogram className="h-28 w-auto" /><p className="mt-10 font-display text-[28px]">{f.name}</p><p className="small muted mt-1">Interior designer, Jaipur</p>
             </div></Tilt>
           )}
         </div>
         <div className="md:col-span-7">
           <h2 id="founder-title" className="h2">About {f.name}</h2>
-          <p className="lead mt-6 max-w-[42ch]">Every project is guided personally, from the first conversation to the last lamp being switched on.</p>
-          <p className="muted mt-5 max-w-[52ch]">{f.biography || 'Aakansha’s own introduction will appear here: the path into design, a way of working, and what makes a room feel right.'}</p>
+          <p className="lead mt-6 max-w-[42ch]">Aakansha designs homes, villas, kitchens and shops in Jaipur.</p>
+          <p className="muted mt-5 max-w-[52ch]">{f.biography || 'Have a room that is not working? Send a photograph on WhatsApp and say what bothers you about it.'}</p>
           {!full && <Link to="/studio" viewTransition className="link mt-4"><span>Meet the studio</span></Link>}
         </div>
       </div>

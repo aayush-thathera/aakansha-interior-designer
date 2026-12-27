@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { materials, principles, process, services, testimonials } from '../../data/content'
+import { materials, principles, process, services } from '../../data/content'
 import { track } from '../../utils/analytics'
 import { Picture } from '../ui/Picture'
 import { Fold, Reveal } from '../ui/Reveal'
@@ -12,7 +12,7 @@ export function Philosophy() {
       <div className="grid lg:grid-cols-12">
         <Reveal image className="lg:col-span-5"><Tilt className="h-full"><Picture src="philosophy" alt="Pale stone stair rising between white walls towards the light" sizes="(min-width: 1024px) 42vw, 100vw" className="aspect-[4/5] h-full w-full lg:aspect-auto" /></Tilt></Reveal>
         <div className="px-gutter py-section lg:col-span-7 lg:pl-[7vw]">
-          <h2 id="philosophy-title" className="h2 max-w-[12ch]">Every Detail Has a Purpose.</h2>
+          <h2 id="philosophy-title" className="h2 max-w-[12ch]">How we decide things</h2>
           <dl className="mt-14 grid max-w-3xl gap-x-12 gap-y-10 sm:grid-cols-2">
             {principles.map((p) => <div key={p.name}><dt className="h3">{p.name}</dt><dd className="muted mt-2 max-w-[38ch]">{p.text}</dd></div>)}
           </dl>
@@ -26,7 +26,7 @@ export function ServiceIndex() {
   const [i, set] = useState(0)
   return (
     <section aria-labelledby="services-title" className="wrap py-section">
-      <h2 id="services-title" className="h2 max-w-[8em]">From one room to the whole building</h2>
+      <h2 id="services-title" className="h2 max-w-[8em]">What you can ask us to do</h2>
       <div className="mt-12 grid gap-x-16 lg:mt-16 lg:grid-cols-12">
         <ul className="lg:col-span-7">
           {services.map((s, n) => (
@@ -56,8 +56,8 @@ export function Materials() {
     <section aria-labelledby="materials-title" className="bg-champagne py-section">
       <div className="wrap">
         <div className="grid gap-6 md:grid-cols-12">
-          <h2 id="materials-title" className="h2 md:col-span-7">Materials you will want to touch</h2>
-          <p className="lead muted max-w-[40ch] md:col-span-5 md:self-end">Seven we return to. Each is chosen for how it ages, not only how it arrives.</p>
+          <h2 id="materials-title" className="h2 md:col-span-7">Seven materials we keep going back to</h2>
+          <p className="lead muted max-w-[40ch] md:col-span-5 md:self-end">And one honest line about living with each of them.</p>
         </div>
         <ul className="mt-12 grid grid-cols-2 gap-x-4 gap-y-8 md:mt-16 md:auto-rows-[280px] md:grid-cols-12 md:gap-5 lg:auto-rows-[340px]"
           onPointerMove={(e) => {
@@ -80,7 +80,7 @@ export function Materials() {
 export function Process() {
   return (
     <section aria-labelledby="process-title" className="wrap py-section">
-      <h2 id="process-title" className="h2 max-w-[16ch]">Six steps, and you always know which one you are in</h2>
+      <h2 id="process-title" className="h2 max-w-[16ch]">What happens after you message us</h2>
       <ol className="mt-14 grid border-l rule lg:mt-20 lg:grid-cols-6 lg:border-l-0 lg:border-t">
         {process.map((p, n) => (
           <Fold key={p.name} order={n} className="relative pb-10 pl-8 last:pb-0 lg:pb-0 lg:pl-0 lg:pr-6 lg:pt-10">
@@ -90,30 +90,6 @@ export function Process() {
           </Fold>
         ))}
       </ol>
-    </section>
-  )
-}
-
-export function Testimonials() {
-  const [i, set] = useState(0)
-  const t = testimonials[i]
-  return (
-    <section aria-labelledby="words-title" className="bg-champagne py-section">
-      <div className="wrap grid gap-10 lg:grid-cols-12">
-        <div className="lg:col-span-4">
-          <h2 id="words-title" className="h3">In our clients’ words</h2>
-          <p className="small muted mt-3 max-w-[34ch]">Sample layout. These lines are placeholders, not reviews, until real clients agree to be quoted.</p>
-        </div>
-        <div className="lg:col-span-8">
-          <figure aria-live="polite" className="min-h-[13em] sm:min-h-[11em]">
-            <blockquote key={t.by} className="page-turn font-display text-[clamp(28px,3.3vw,46px)] leading-[1.16]">{t.quote}</blockquote>
-            <figcaption className="muted mt-6">{t.by}</figcaption>
-          </figure>
-          <div className="mt-6 flex gap-2" role="group" aria-label="Choose a testimonial">
-            {testimonials.map((x, n) => <button key={x.by} type="button" aria-pressed={n === i} aria-label={`Testimonial ${n + 1} of ${testimonials.length}`} onClick={() => set(n)} className="group grid h-12 w-14 place-items-center"><span className="block h-px w-full bg-taupe group-aria-pressed:h-[3px] group-aria-pressed:bg-espresso" /></button>)}
-          </div>
-        </div>
-      </div>
     </section>
   )
 }

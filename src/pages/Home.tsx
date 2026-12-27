@@ -3,12 +3,13 @@ import { Link } from 'react-router-dom'
 import { Hero } from '../components/hero/Hero'
 import { ProjectCard } from '../components/portfolio/ProjectCard'
 import { SignatureSpaces } from '../components/portfolio/SignatureSpaces'
-import { Materials, Philosophy, Process, ServiceIndex, Testimonials } from '../components/services/Sections'
+import { Materials, Philosophy, Process, ServiceIndex } from '../components/services/Sections'
 import { ContactSection } from '../components/contact/ContactSection'
 import { Picture } from '../components/ui/Picture'
 import { Reveal } from '../components/ui/Reveal'
 import { Tilt } from '../components/ui/Tilt'
 import { projects } from '../data/projects'
+import { Sun } from '../components/services/Sun'
 import { Founder } from '../components/services/Founder'
 
 export default function Home() {
@@ -20,8 +21,8 @@ export default function Home() {
         <div className="flex flex-col lg:col-span-6">
           <h2 id="intro-title" className="h2 max-w-[7em]">An Expression of Timeless Living.</h2>
           <Reveal className="mt-8 max-w-[44ch] lg:mt-12">
-            <p className="lead">AAKANSHA is an interior design studio in Jaipur for people who want their rooms to feel settled, personal and quietly certain.</p>
-            <p className="muted mt-5">We begin with proportion and daylight. Then come a few honest materials, and furniture made for the way you live. What remains is a space that needs no explaining.</p>
+            <p className="lead">AAKANSHA is an interior design studio in Jaipur for flats, villas, kitchens and shops.</p>
+            <p className="muted mt-5">We start with a floor plan and a tape measure, and ask where the sun comes in. Then we ask what annoys you about the house you live in now. That second answer usually decides more of the design than any reference picture.</p>
             <Link to="/studio" viewTransition className="link mt-4"><span>About the studio</span></Link>
           </Reveal>
           <Reveal image className="mt-12 hidden w-[58%] lg:mt-auto lg:block lg:pt-16"><Tilt className="h-full"><Picture src="intro-detail" alt="Curved limestone steps around a rounded wall" sizes="26vw" className="aspect-[5/4]" position="50% 70%" /></Tilt></Reveal>
@@ -49,8 +50,8 @@ export default function Home() {
       <Kitchen />
       <Materials />
       <Process />
+      <Sun />
       <Founder />
-      <Testimonials />
       <ContactSection />
     </>
   )
