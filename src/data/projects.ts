@@ -18,8 +18,8 @@ export interface Project {
 export const projects: Project[] = [
   {
     slug: 'luxury-residences', category: 'Luxury Residences', title: 'The Panelled House', type: 'Private family residence',
-    line: 'Classical rooms, softened for the way a family lives now.',
-    overview: 'A study in restraint for a formal house. Panelling, cornices and tall windows stay; heavy furniture gives way to fewer, deeper pieces that invite people to sit down.',
+    line: 'An old, formal house with the heavy furniture taken out.',
+    overview: 'Panelling, cornices and tall windows stay; heavy furniture gives way to fewer, deeper pieces that invite people to sit down.',
     concept: 'The rooms are arranged around the afternoon. Seating follows the light from the breakfast table to the fireside, so each room has an hour when it is at its best.',
     materials: [{ name: 'Painted timber', use: 'Panelling and arched headboard' }, { name: 'Aged leather', use: 'Fireside seating' }, { name: 'Walnut', use: 'Dining table and joinery' }, { name: 'Sheer linen', use: 'Full-height curtains' }],
     cover: { src: 'res-cover', alt: 'Fireside corner with a brown leather sofa, white lamp and panelled walls' },
@@ -48,7 +48,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'penthouse-interiors', category: 'Penthouse Interiors', title: 'Above the Treeline', type: 'Penthouse apartment',
-    line: 'Dark materials that let the horizon do the talking.',
+    line: 'Dark timber and stone, low furniture, big windows.',
     overview: 'High rooms can feel exposed. Here deep timber, stone and low furniture give the interior weight, and the glass is left to the view.',
     concept: 'The interior is kept a shade darker than the sky. By day the view is framed; by evening the rooms close in and glow.',
     materials: [{ name: 'Grey marble', use: 'Living room feature wall' }, { name: 'Ribbed walnut', use: 'Bedroom walls' }, { name: 'Black granite', use: 'Bathroom' }, { name: 'Wool', use: 'Hand-tufted rugs' }],
@@ -58,9 +58,9 @@ export const projects: Project[] = [
   },
   {
     slug: 'private-spaces', category: 'Private Spaces', title: 'Rooms for One', type: 'Dressing room and bath suite',
-    line: 'The rooms nobody else sees, given the most care.',
+    line: 'A dressing room and bathroom planned together.',
     overview: 'A dressing room and bathroom planned as a slow sequence: undress, bathe, rest. Each step has its own light and its own material underfoot.',
-    concept: 'Noise is a material too. Clothes sit behind glass, fittings are few, and the stone runs unbroken from wall to floor.',
+    concept: 'Clothes sit behind glass, fittings are few, and the stone runs unbroken from wall to floor.',
     materials: [{ name: 'Vein-cut travertine', use: 'Shower walls and bench' }, { name: 'Dark bronze', use: 'Fittings and glazing' }, { name: 'Oak', use: 'Floors and curved cabinet' }, { name: 'Leather', use: 'Dressing room chairs' }],
     cover: { src: 'priv-cover', alt: 'Dressing room with open wardrobes, two lounge chairs and an oak floor' },
     wide: { src: 'priv-wide', alt: 'Walk-in shower lined in vein-cut travertine' },
@@ -68,7 +68,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'commercial-interiors', category: 'Commercial Interiors', title: 'The Long Lounge', type: 'Hospitality lounge and reception',
-    line: 'A public room with the manners of a private one.',
+    line: 'Reception, lounge and bar on one floor.',
     overview: 'Reception, lounge and bar share one floor but not one mood. Lower light and softer seating lead guests from arrival to a longer stay.',
     concept: 'People choose their seat by its back. Every group of chairs has a wall, a screen or a planted edge behind it, so the room feels full before it is.',
     materials: [{ name: 'Black marble', use: 'Reception desk' }, { name: 'Brass', use: 'Edges and inlay' }, { name: 'Slatted timber', use: 'Ceilings and screens' }, { name: 'Bouclé', use: 'Lounge seating' }],

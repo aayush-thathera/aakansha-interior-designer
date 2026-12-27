@@ -30,3 +30,10 @@ npm run test:optional # analytics consent, with a fake service
 
 ## Deploy
 `npm run build`, then host `dist/` on any static host. All paths must fall back to `index.html` (`public/_redirects` for Netlify and Cloudflare Pages, `vercel.json` for Vercel are included).
+
+## Search
+
+- Live address: set once as `url` in `src/data/site.ts`. Titles, descriptions and structured data: `src/data/seo.ts`. Jaipur pages: `src/data/jaipur.ts`.
+- Articles: `src/content/journal/*.md`. Start each with `=== address | title | room`.
+- `npm run build` writes a finished HTML file for every address, `sitemap.xml` and `robots.txt`. `npm run test:seo` then checks them all.
+- Sample projects are marked noindex. When real projects replace them, change `index: false` in `src/data/seo.ts`.

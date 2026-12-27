@@ -13,8 +13,8 @@ export default function Studio() {
         <h1 className="display lg:col-span-8 lg:row-start-1 lg:self-end">A studio for rooms that last</h1>
         <Picture priority src="studio" alt="Spiral stone stair seen from above, lit along its edge" sizes="(min-width: 1024px) 34vw, 100vw" className="aspect-[4/5] lg:col-span-4 lg:row-span-2" />
         <div className="max-w-[52ch] lg:col-span-6 lg:self-end">
-          <p className="lead">We design interiors the way buildings are designed: structure first, surface last.</p>
-          <p className="muted mt-5">Styles come and go, but some things keep working: good proportion, morning light, a door that closes softly. We build each project on those, and let your life provide the character.</p>
+          <p className="lead">The layout gets most of our time. Paint and cushions come at the end.</p>
+          <p className="muted mt-5">If the plan is wrong, no sofa will fix it. So we test where doors swing, where the fridge opens and where you will drop your keys before anyone picks a colour.</p>
         </div>
       </section>
       <Philosophy />
@@ -24,7 +24,7 @@ export default function Studio() {
         <div className="max-w-[46ch] lg:col-span-6">
           <h2 className="h2">A personal way of working</h2>
           <p className="muted mt-6">We ask about routines before we ask about colours. Where do you drink your first coffee? Who cooks? What do you hide when guests arrive? The answers draw most of the plan.</p>
-          <p className="muted mt-4">You see drawings, samples and costs together, so each decision is made once and made well.</p>
+          <p className="muted mt-4">You see the drawing, the sample and the cost at the same meeting, so you are not choosing blind.</p>
         </div>
       </section>
       <Materials />
