@@ -1,0 +1,174 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/cormorant-garamond/wght.css';
+@import '@fontsource-variable/manrope/wght.css';
+
+@theme {
+  --color-*: initial;
+  --color-ivory: #f5f1e9;
+  --color-champagne: #e8dfd2;
+  --color-espresso: #28231f;
+  --color-taupe: #817568;
+  --color-taupe-ink: #685d52;
+  --color-gold: #b89a67;
+  --color-night: #1d1b19;
+  --color-error: #8c3b2a;
+  --color-taupe-light: #b9ada0;
+  --color-espresso-soft: #3d352e;
+  --color-shade: rgb(20 17 14);
+  --color-light: #fff;
+  --font-display: 'Cormorant Garamond Variable', 'Cormorant Garamond', Georgia, serif;
+  --font-sans: 'Manrope Variable', Manrope, system-ui, sans-serif;
+  --radius-*: initial;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-move: cubic-bezier(0.77, 0, 0.175, 1);
+  --spacing-gutter: clamp(20px, 4.4vw, 64px);
+  --spacing-section: clamp(88px, 11vw, 168px);
+  --breakpoint-2xl: initial;
+}
+
+@layer base {
+  html { overflow-x: clip; background: var(--color-ivory); -webkit-text-size-adjust: 100%; scroll-padding-top: 96px; }
+  body { overflow-x: clip; color: var(--color-espresso); font: 400 16px/1.65 var(--font-sans); -webkit-font-smoothing: antialiased; }
+  h1, h2, h3 { font-family: var(--font-display); font-weight: 450; text-wrap: balance; overflow-wrap: break-word; min-width: 0; }
+  p { text-wrap: pretty; }
+  button { cursor: pointer; }
+  a, button, [role='tab'], input, select, textarea, summary { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+  :focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+  ::selection { background: var(--color-gold); color: var(--color-night); }
+}
+
+@layer components {
+  .wrap { width: 100%; max-width: 1440px; margin-inline: auto; padding-inline: var(--spacing-gutter); }
+  .display { font-size: clamp(46px, 7.4vw, 108px); line-height: 0.95; letter-spacing: -0.022em; }
+  .display, .h2, .h3 { font-family: var(--font-display); font-weight: 450; }
+  .h2 { font-size: clamp(38px, 5vw, 72px); line-height: 1.02; letter-spacing: -0.016em; }
+  .h3 { font-size: clamp(26px, 2.3vw, 34px); line-height: 1.12; letter-spacing: -0.008em; }
+  .lead { font-size: clamp(18px, 1.45vw, 21px); line-height: 1.6; }
+  .small { font-size: 14px; line-height: 1.55; }
+  .muted { color: var(--color-taupe-ink); }
+  .on-dark .muted { color: var(--color-taupe-light); }
+  .wordmark { font-family: var(--font-display); font-weight: 500; letter-spacing: 0.2em; margin-right: -0.2em; line-height: 1; }
+
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; padding: 0 28px; font-weight: 500; font-size: 15px; border: 1px solid currentColor;
+    transition: background-color 180ms var(--ease-out), color 180ms var(--ease-out), border-color 180ms var(--ease-out), transform 180ms var(--ease-out); }
+  .btn:active { transform: scale(0.98); }
+  .btn-solid { background: var(--color-espresso); color: var(--color-ivory); border-color: var(--color-espresso); }
+  .on-dark .btn-solid, .btn-solid.light { background: var(--color-ivory); color: var(--color-night); border-color: var(--color-ivory); }
+  .on-dark :is(.btn, .link, a, button):focus-visible { outline-color: var(--color-gold); }
+  .btn:disabled { background: var(--color-taupe-ink); border-color: var(--color-taupe-ink); color: var(--color-ivory); cursor: wait; }
+  @media (hover: hover) {
+    .btn-solid:hover { background: var(--color-espresso-soft); border-color: var(--color-espresso-soft); }
+    .on-dark .btn-solid:hover, .btn-solid.light:hover { background: var(--color-champagne); border-color: var(--color-champagne); }
+    .btn-line:hover { background: var(--color-espresso); color: var(--color-ivory); border-color: var(--color-espresso); }
+    .on-dark .btn-line:hover { background: var(--color-ivory); color: var(--color-night); border-color: var(--color-ivory); }
+  }
+
+  /* Text link: a hairline that redraws from the left on hover. */
+  .link { display: inline-block; padding-block: 12px; font-weight: 500; }
+  .link > span, .navlink > span { background: linear-gradient(currentColor, currentColor) 0 100% / 100% 1px no-repeat; padding-bottom: 4px; }
+  .navlink > span { background-size: 0 1px; }
+  .navlink[aria-current='page'] > span { background-size: 100% 1px; }
+  @media (hover: hover) {
+    .link:hover > span, .navlink:hover > span { animation: draw-line 420ms var(--ease-out); background-size: 100% 1px; }
+  }
+
+  .rule { border-color: color-mix(in srgb, currentColor 18%, transparent); }
+
+  /* Reveal: visible by default; only hidden while scripting is ready to show it. */
+  .js .reveal { opacity: 0; transform: translateY(18px); }
+  .js .reveal[data-seen] { opacity: 1; transform: none; transition: opacity 700ms var(--ease-out), transform 700ms var(--ease-out); }
+  /* Photographs swing up into place, once, like a panel being set. The observer watches the still outer box. */
+  .unveil { perspective: 1400px; }
+  .js .unveil > .unveil-plane { transform-origin: 50% 100%; transform: rotateX(var(--swing, 13deg)) scale(0.94); opacity: 0.25; }
+  .js .unveil[data-seen] > .unveil-plane { transform: none; opacity: 1; transition: transform 1100ms var(--ease-out), opacity 500ms ease-out; }
+  @media (max-width: 767px) { .unveil { --swing: 6deg; } }
+  /* Smaller pieces unfold from their top edge; the footer mark turns once like a cast medallion. */
+  .js .fold > .fold-plane { transform-origin: var(--hinge, 50% 0); transform: perspective(1000px) var(--from, rotateX(-42deg)); opacity: 0; }
+  .js .fold[data-seen] > .fold-plane { transform: perspective(1000px); opacity: 1; transition: transform 1000ms var(--ease-out) var(--delay), opacity 450ms ease-out var(--delay); }
+  .fold-turn { --from: rotateY(-150deg); --hinge: 50% 50%; }
+  @media (max-width: 767px) { .fold { --delay: 0ms !important; } .fold:not(.fold-turn) { --from: rotateX(-24deg); } }
+  /* Service photographs are hinged panels: the finished one swings away, the next closes in. */
+  .panels { perspective: 1500px; }
+  .panel { transform-origin: 0 50%; transform: rotateY(38deg) translateZ(-80px); opacity: 0; transition: transform 800ms var(--ease-out), opacity 450ms ease-out; }
+  .panel.is-past { transform: rotateY(-38deg) translateZ(-80px); }
+  .panel.is-front { transform: none; opacity: 1; }
+  .page-turn { transform-origin: 0 50%; animation: page-turn 700ms var(--ease-out); }
+  .zoom img { transition: transform 900ms var(--ease-out); }
+  @media (hover: hover) { a:hover .zoom img, .zoom:hover img { transform: scale(1.025); } }
+
+  .field { width: 100%; min-height: 52px; padding: 12px 0; background: transparent; border: 0; border-bottom: 1px solid var(--color-taupe); font-size: 17px; color: var(--color-espresso); transition: border-color 180ms; }
+  .field:focus { outline: 0; border-color: var(--color-espresso); box-shadow: 0 1px 0 var(--color-espresso); }
+  .field[aria-invalid='true'] { border-color: var(--color-error); }
+  select.field { appearance: none; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' fill='none' stroke='%2328231F' stroke-width='1.4'%3E%3Cpath d='m1 1 6 6 6-6'/%3E%3C/svg%3E") right 2px center no-repeat; padding-right: 28px; border-radius: 0; }
+
+  .material::after { content: ''; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity 320ms; mix-blend-mode: soft-light;
+    background: radial-gradient(420px circle at var(--x, 50%) var(--y, 30%), var(--color-light), transparent 70%); }
+  @media (hover: hover) { .material:hover::after { opacity: 0.9; } }
+
+  .mono-draw path[pathLength] { stroke-dasharray: 1; animation: draw 900ms var(--ease-move) both; }
+  .mono-draw .mono-fill { animation: fade 600ms 420ms ease-out both; }
+  .mono-draw path.mono-door { animation: draw 620ms 640ms var(--ease-move) both; }
+}
+
+@keyframes draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes fade { from { opacity: 0; } }
+@keyframes draw-line { from { background-size: 0 1px; } }
+@keyframes page-in { from { opacity: 0; } }
+@keyframes page-out { to { opacity: 0; } }
+
+::view-transition-old(root) { animation: page-out 160ms ease-in both; }
+::view-transition-new(root) { animation: page-in 320ms 80ms ease-out both; }
+::view-transition-group(project) { animation-duration: 560ms; animation-timing-function: cubic-bezier(0.77, 0, 0.175, 1); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 1ms !important; animation-delay: 0ms !important; transition-duration: 1ms !important; }
+  .js .reveal, .js .unveil > .unveil-plane, .js .fold > .fold-plane { opacity: 1; transform: none; }
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+}
+
+.menu { transition: opacity 220ms var(--ease-out), overlay 220ms allow-discrete, display 220ms allow-discrete; opacity: 0; }
+.menu[open] { opacity: 1; }
+@starting-style { .menu[open] { opacity: 0; } }
+.menu::backdrop { background: transparent; }
+
+/* Hero: the still is framed exactly like the live camera (which uses 90% of the traced view). */
+.hero-still { transform: scale(1.1111); }
+.hero-shade { background: linear-gradient(to bottom, color-mix(in srgb, var(--color-shade) 62%, transparent), transparent 24%, transparent 55%, color-mix(in srgb, var(--color-shade) 60%, transparent)), linear-gradient(100deg, color-mix(in srgb, var(--color-shade) 62%, transparent), transparent 52%); }
+.hero-night { animation: night-lift 1100ms 850ms ease-in-out both; }
+.hero-mark { animation: page-out 420ms 1000ms ease-in both; }
+.hero-copy { animation: copy-in 900ms 1250ms var(--ease-out) both; }
+.scroll-cue { width: 1px; height: 32px; background: currentColor; transform-origin: top; animation: cue 1400ms 2600ms var(--ease-move) 2 both; }
+@keyframes night-lift { to { opacity: 0; visibility: hidden; } }
+@keyframes copy-in { from { opacity: 0; transform: translateY(14px); } }
+@keyframes page-turn { from { opacity: 0; transform: perspective(1200px) rotateY(24deg); } }
+@keyframes cue { 0% { transform: scaleY(0); } 60%, 100% { transform: scaleY(1); } }
+@media (max-aspect-ratio: 1/1) {
+  .hero-still { transform: none; }
+  .hero-shade { background: linear-gradient(to bottom, color-mix(in srgb, var(--color-shade) 60%, transparent), transparent 20%, transparent 30%, color-mix(in srgb, var(--color-shade) 70%, transparent) 64%, color-mix(in srgb, var(--color-shade) 86%, transparent)); }
+}
+
+.tilt { perspective: 1100px; }
+.tilt-plane { transition: transform 420ms var(--ease-out); }
+@media (prefers-reduced-motion: reduce) { .tilt-plane { transform: none !important; } }
+
+.hero-title { font-size: clamp(46px, min(7.2vw, 13.2svh), 112px); line-height: 0.92; }
+
+/* Modular kitchen: a small CSS 3D room. Units rise from the floor when a layout uses them; only transform and opacity move. */
+.kitchen { --cm: 0.72px; --wood: #8a6547; --wood-shade: #5f4531; position: relative; height: 330px; perspective: 1500px; }
+@media (min-width: 640px) { .kitchen { --cm: 1.15px; height: 500px; } }
+@media (min-width: 1280px) { .kitchen { --cm: 1.35px; height: 580px; } }
+.kitchen i { position: absolute; display: block; }
+.kitchen-room { position: absolute; left: 50%; top: 60%; width: calc(360 * var(--cm)); height: calc(300 * var(--cm)); transform-style: preserve-3d; transition: transform 1100ms var(--ease-out);
+  background: repeating-linear-gradient(0deg, transparent 0 calc(59 * var(--cm)), rgb(40 35 31 / 0.16) calc(59 * var(--cm)) calc(60 * var(--cm))), repeating-linear-gradient(90deg, var(--color-champagne) 0 calc(59 * var(--cm)), #cfc3b2 calc(59 * var(--cm)) calc(60 * var(--cm))); }
+.wall-back { left: 0; top: 0; width: 100%; height: calc(230 * var(--cm)); transform-origin: 50% 0; transform: rotateX(90deg); background: linear-gradient(#a99c8b, #c9bdac); }
+.wall-side { left: 100%; top: 0; height: 100%; width: calc(230 * var(--cm)); transform-origin: 0 50%; transform: rotateY(-90deg); background: linear-gradient(90deg, #94887a, #b5a999); }
+.unit { position: absolute; transform-style: preserve-3d; transform-origin: 50% 50% 0; transform: scaleZ(0.01); opacity: 0; transition: transform 850ms var(--ease-out), opacity 200ms ease-out 200ms; }
+.unit[data-on] { transform: none; opacity: 1; transition: transform 850ms var(--ease-out) 90ms, opacity 160ms ease-out 90ms; }
+.unit-top { inset: 0; background: linear-gradient(115deg, #f3eee6 0 38%, #d8d0c5 40%, #f1ece4 43% 71%, #ddd5ca 73%, #f3eee6 76%); }
+.unit-front { left: 0; top: 100%; width: 100%; transform-origin: 50% 0; transform: rotateX(90deg); background: repeating-linear-gradient(90deg, transparent 0 calc(58.6 * var(--cm)), rgb(20 17 14 / 0.6) calc(58.6 * var(--cm)) calc(60 * var(--cm))), linear-gradient(var(--wood-shade), var(--wood)); }
+.unit-side { left: 0; top: 0; height: 100%; transform-origin: 0 50%; transform: rotateY(-90deg); background: repeating-linear-gradient(0deg, transparent 0 calc(58.6 * var(--cm)), rgb(20 17 14 / 0.5) calc(58.6 * var(--cm)) calc(60 * var(--cm))), linear-gradient(90deg, #463324, var(--wood-shade)); }
+.unit-tall .unit-top { background: var(--wood); }
+.unit-back .unit-top { background: radial-gradient(circle at 60% 34%, #28231f 0 calc(8 * var(--cm)), transparent calc(9 * var(--cm))), radial-gradient(circle at 60% 72%, #28231f 0 calc(6 * var(--cm)), transparent calc(7 * var(--cm))), radial-gradient(circle at 67% 34%, #28231f 0 calc(6 * var(--cm)), transparent calc(7 * var(--cm))), radial-gradient(circle at 67% 72%, #28231f 0 calc(8 * var(--cm)), transparent calc(9 * var(--cm))), linear-gradient(115deg, #f3eee6 0 38%, #d8d0c5 40%, #f1ece4 43%); }
+.layout-choice { border-bottom: 1px solid transparent; color: var(--color-taupe-light); transition: color 200ms ease-out, border-color 200ms ease-out; }
+.layout-choice[aria-pressed='true'] { color: var(--color-ivory); border-color: var(--color-gold); }
+@media (hover: hover) { .layout-choice:hover { color: var(--color-ivory); } }
