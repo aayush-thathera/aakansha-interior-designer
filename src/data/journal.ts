@@ -3,6 +3,8 @@ import list from './journal.json'
 
 /** Each topic is one text file in src/content/journal. An article starts with "=== address | title | room"; the room picks its picture. */
 export const topics = [
+  { id: 'simple-rooms', name: 'Simple room designs', line: 'Hall, bedroom, kitchen, bathroom, flat and shop, with sizes.' },
+  { id: 'simple-furniture', name: 'Simple furniture, wall and ceiling designs', line: 'TV unit, almirah, mandir, doors, tiles, POP and colours.' },
   { id: 'living-rooms', name: 'Living rooms', line: 'Sofas, layouts, television walls and rooms people stay in.' },
   { id: 'bedrooms', name: 'Bedrooms', line: 'Sleep, storage and calm, down to the bedside switch.' },
   { id: 'kitchens', name: 'Kitchens', line: 'Heights, layouts, cabinets and worktops that survive daily cooking.' },
@@ -19,6 +21,8 @@ export const topics = [
 ]
 type Shot = { src: ImageKey; alt: string }
 const shots: Record<string, Shot[]> = {
+  materials: [{ src: 'mat-marble', alt: 'White marble with grey veins' }, { src: 'mat-travertine', alt: 'Warm travertine surface' }, { src: 'mat-wood', alt: 'Dark timber grain' }],
+  colour: [{ src: 'svc-consult', alt: 'Colour samples held over drawings' }, { src: 'mat-plaster', alt: 'Hand-finished plaster wall' }, { src: 'about', alt: 'Vaulted ceiling in warm light' }],
   living: [{ src: 'sig-living', alt: 'Living room with a cream sofa and low tables' }, { src: 'svc-residential', alt: 'Beige sofa with dark cushions below a large abstract painting' }, { src: 'pent-cover', alt: 'Living room with tall windows and deep seating' }],
   bedroom: [{ src: 'sig-bedroom', alt: 'Bedroom with timber details and soft lighting' }, { src: 'apt-2', alt: 'Bed in layered neutral linen with a timber headboard' }, { src: 'pent-wide', alt: 'Bedroom with a large bed and a chandelier' }],
   kitchen: [{ src: 'svc-kitchen', alt: 'Timber kitchen with a marble splashback' }, { src: 'apt-1', alt: 'Curved timber kitchen with a marble splashback' }, { src: 'sig-kitchen', alt: 'Kitchen with a veined marble island' }],
