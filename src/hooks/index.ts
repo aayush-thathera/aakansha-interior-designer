@@ -1,21 +1,13 @@
 import { useEffect, useRef, useState, useSyncExternalStore } from 'react'
-import { useLocation } from 'react-router-dom'
 
 export function useMedia(query: string) {
   return useSyncExternalStore(
     (cb) => { const m = matchMedia(query); m.addEventListener('change', cb); return () => m.removeEventListener('change', cb) },
     () => matchMedia(query).matches,
+    () => false,
   )
 }
 export const useReducedMotion = () => useMedia('(prefers-reduced-motion: reduce)')
-
-export function usePageTitle(title: string, description?: string) {
-  const { pathname } = useLocation()
-  useEffect(() => {
-    document.title = title === 'Home' ? 'AAKANKSHA | Interior architecture and design' : `${title} | AAKANKSHA`
-    if (description) document.querySelector('meta[name="description"]')?.setAttribute('content', description)
-  }, [title, description, pathname])
-}
 
 /** Adds data-seen once, when the element first comes into view. One shared observer, no scroll listener. */
 let io: IntersectionObserver | null = null

@@ -1,1 +1,38 @@
-{"rewrites":[{"source":"/((?!assets/|images/|hero/).*)","destination":"/index.html"}],"headers":[{"source":"/(images|hero)/(.*)","headers":[{"key":"Cache-Control","value":"public, max-age=604800"}]}]}
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/blog",
+      "destination": "/journal",
+      "permanent": true
+    },
+    {
+      "source": "/blog/:slug",
+      "destination": "/journal/:slug",
+      "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "aakanksha-interiors.vercel.app"
+        }
+      ],
+      "destination": "https://aakansha-interior-designer.vercel.app/$1",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(images|hero)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    }
+  ]
+}

@@ -6,15 +6,13 @@ import { Reveal } from '../components/ui/Reveal'
 import { Tilt } from '../components/ui/Tilt'
 import { Process } from '../components/services/Sections'
 import { services } from '../data/content'
-import { usePageTitle } from '../hooks'
 import { Closing } from './Studio'
 
 export default function Services() {
-  usePageTitle('Services', 'Residential, villa and apartment interiors, space planning, bespoke furniture, kitchens, commercial interiors, turnkey delivery and consultation.')
   return (
     <>
       <section className="wrap pt-14 lg:pt-20">
-        <h1 className="display">Services</h1>
+        <h1 className="display max-w-[12ch]">Interior design services in Jaipur</h1>
         <p className="lead mt-6 max-w-[46ch]">Take the whole journey with us, or only the part you need.</p>
         <nav aria-label="Services on this page" className="mt-10 border-y rule py-3 lg:mt-14">
           <ul className="grid gap-x-10 sm:grid-cols-2 lg:grid-cols-3">{services.map((s) => <li key={s.id}><a href={`#${s.id}`} className="navlink flex min-h-12 items-center"><span>{s.name}</span></a></li>)}</ul>
@@ -31,7 +29,7 @@ export default function Services() {
               <p className="lead mt-4">{s.short}</p>
               <p className="muted mt-4 max-w-[50ch]">{s.text}</p>
               <ul className="mt-6">{s.includes.map((x) => <li key={x} className="border-t rule py-2.5">{x}</li>)}</ul>
-              <a href={whatsappUrl(`Hello AAKANKSHA, I would like to ask about ${s.name.toLowerCase()}.`)} target="_blank" rel="noreferrer" className="link mt-3" onClick={() => track('whatsapp_clicked', { place: 'services' })}><span>Ask about {s.name.toLowerCase()}</span></a>
+              <a href={whatsappUrl(`Hello AAKANSHA, I would like to ask about ${s.name.toLowerCase()}.`)} target="_blank" rel="noreferrer" className="link mt-3" onClick={() => track('whatsapp_clicked', { place: 'services' })}><span>Ask about {s.name.toLowerCase()}</span></a>
             </div>
           </section>
         ))}

@@ -1,7 +1,5 @@
 import { Link } from 'react-router-dom'
-import { usePageTitle } from '../hooks'
 export function NotFound() {
-  usePageTitle('Page not found')
   return (
     <section className="wrap flex min-h-[70svh] flex-col items-start justify-center py-section">
       <h1 className="display max-w-[12ch]">This room does not exist</h1>

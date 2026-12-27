@@ -16,7 +16,7 @@ export function Header() {
   return (
     <header className={`${dark ? 'on-dark absolute inset-x-0 text-ivory' : 'relative border-b rule'} top-0 z-20`}>
       <div className="wrap flex h-20 items-center justify-between lg:h-24">
-        <Link to="/" viewTransition aria-label="AAKANKSHA, home" className="flex min-h-12 items-center gap-4">
+        <Link to="/" viewTransition aria-label="AAKANSHA, home" className="flex min-h-12 items-center gap-4">
           <Monogram className="h-8 w-auto lg:h-9" />
           <Wordmark className="text-[19px] lg:text-[21px]" />
         </Link>

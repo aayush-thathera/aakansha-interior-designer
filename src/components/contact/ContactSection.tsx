@@ -15,7 +15,7 @@ export function ContactSection({ page }: { page?: boolean }) {
         <div className="grid gap-8 sm:grid-cols-2 lg:order-1 lg:col-span-5 lg:block">
           <Reveal image><Tilt className="h-full"><Picture src="contact" alt="Sunlit window with a linen curtain and a low armchair" sizes="(min-width: 1024px) 36vw, 100vw" className="aspect-[4/5] lg:max-w-[420px]" position="50% 40%" priority={page} /></Tilt></Reveal>
           <div className="lg:mt-8">
-            <p className="max-w-[36ch]">Tell us about the space, or message directly on WhatsApp.</p>
+            <p className="max-w-[36ch]">For homes, villas, flats, kitchens and shops in Jaipur. Tell us about the space, or message directly on WhatsApp. A floor plan and a few photographs help us answer well.</p>
             <ContactLinks place="contact" className="mt-3" />
             {site.location && <p className="muted mt-3">{site.location}</p>}
           </div>

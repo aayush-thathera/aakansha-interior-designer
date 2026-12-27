@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import { ProjectCard } from '../components/portfolio/ProjectCard'
 import { projects } from '../data/projects'
-import { usePageTitle } from '../hooks'
 import { track } from '../utils/analytics'
 import { Closing } from './Studio'
 
@@ -19,7 +18,6 @@ const layout = [
 const sorted = ['penthouse-interiors', 'luxury-residences', 'private-spaces', 'contemporary-villas', 'modern-apartments', 'commercial-interiors'].map((s) => projects.find((p) => p.slug === s)!)
 
 export default function Projects() {
-  usePageTitle('Projects', 'Residences, villas, apartments, penthouses, private rooms and commercial interiors by AAKANKSHA.')
   const [group, set] = useState('all')
   const shown = sorted.filter((p) => groups.find((g) => g.id === group)!.match(p.slug))
   return (

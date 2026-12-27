@@ -16,5 +16,5 @@ export function Monogram({ className = '', title, animate }: { className?: strin
   )
 }
 export function Wordmark({ className = '' }: { className?: string }) {
-  return <span className={`wordmark ${className}`}>AAKANKSHA</span>
+  return <span className={`wordmark ${className}`}>AAKANSHA</span>
 }

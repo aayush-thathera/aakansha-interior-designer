@@ -1,16 +1,18 @@
 {
-  "name": "aakanksha",
+  "name": "aakansha",
   "private": true,
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite --port 5180",
-    "build": "tsc --noEmit && vite build",
+    "dev": "node tools/journal.mjs && vite --port 5180",
+    "build": "node tools/journal.mjs && tsc --noEmit && vite build && vite build --ssr src/prerender.tsx --outDir node_modules/.prerender --logLevel warn && node tools/prerender.mjs",
     "preview": "vite preview --port 5181",
     "typecheck": "tsc --noEmit",
     "test": "node tests/site.mjs",
     "test:perf": "node tests/perf.mjs",
-    "test:optional": "node tests/optional.mjs"
+    "test:optional": "node tests/optional.mjs",
+    "journal": "node tools/journal.mjs",
+    "test:seo": "node tests/seo.mjs"
   },
   "dependencies": {
     "@fontsource-variable/cormorant-garamond": "^6.0.1",

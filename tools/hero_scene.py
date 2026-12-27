@@ -1,4 +1,4 @@
-"""AAKANKSHA hero salon. Models the room, path-traces its light and exports light geometry for the browser.
+"""AAKANSHA hero salon. Models the room, path-traces its light and exports light geometry for the browser.
 Run: python hero_scene.py <polyhaven_dir> <out_dir> <preview|final|export> [land|port]   (needs `pip install bpy==5.3.1 pillow`)
 Textures, sky and small props: Poly Haven (CC0). Room and furniture: modelled here."""
 import bpy, sys, math, json, random, os

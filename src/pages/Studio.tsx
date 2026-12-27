@@ -5,10 +5,8 @@ import { Materials, Philosophy, Process } from '../components/services/Sections'
 import { Picture } from '../components/ui/Picture'
 import { Reveal } from '../components/ui/Reveal'
 import { Tilt } from '../components/ui/Tilt'
-import { usePageTitle } from '../hooks'
 
 export default function Studio() {
-  usePageTitle('Studio', 'The philosophy, materials and process behind AAKANKSHA, a studio for interior architecture and design.')
   return (
     <>
       <section className="wrap grid gap-x-10 gap-y-10 pb-section pt-14 lg:grid-cols-12 lg:pt-20">

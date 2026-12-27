@@ -10,7 +10,7 @@ export type AnalyticsEvent =
 
 const key = import.meta.env.VITE_POSTHOG_KEY as string | undefined
 const host = (import.meta.env.VITE_POSTHOG_HOST as string | undefined) || 'https://eu.i.posthog.com'
-const STORE = 'aakanksha-analytics'
+const STORE = 'aakansha-analytics'
 let client: PostHog | null = null
 
 const read = () => { try { return localStorage.getItem(STORE) } catch { return null } }
