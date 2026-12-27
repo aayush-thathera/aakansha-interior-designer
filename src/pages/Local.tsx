@@ -23,7 +23,7 @@ export default function Local() {
         </div>
         <Tilt className="lg:col-span-5"><Picture priority src={l.image.src} alt={l.image.alt} sizes="(min-width: 1024px) 40vw, 100vw" className="aspect-[4/5]" /></Tilt>
       </section>
-      {l.path.includes('kitchen') ? <Kitchen /> : <Sun />}
+      {l.path.includes('kitchen') ? <Kitchen /> : /designer-jaipur$|villa/.test(l.path) && <Sun />}
       <div className="wrap py-section">
         {l.parts.map((s) => (
           <section key={s.h} className="grid gap-x-16 gap-y-5 border-t rule py-10 lg:grid-cols-12 lg:py-14">

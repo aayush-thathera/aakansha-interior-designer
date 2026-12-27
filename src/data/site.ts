@@ -5,6 +5,8 @@
 export const site = {
   name: 'AAKANSHA',
   url: 'https://aakansha-interior-designer.vercel.app', // change here when a domain is bought
+  googleVerification: 'wkfV0HVyeH841XXk7ihw6puoMg7bGy-mk6vMd1qGEBI', // Search Console ownership; keep it, or Google forgets who owns the site
+  googleAnalytics: '', // measurement ID, e.g. 'G-ABC123'; public by design
   whatsapp: '918114494117', // digits only with country code; every enquiry goes here
   pinterest: '', // hidden while empty; full address
   location: 'Jaipur, Rajasthan',
