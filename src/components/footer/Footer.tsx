@@ -19,7 +19,7 @@ export function ContactLinks({ place, className = '' }: { place: string; classNa
 export function Footer() {
   return (
     <footer className="on-dark bg-night text-ivory">
-      <div className="wrap grid gap-y-14 pb-10 pt-20 md:grid-cols-12 md:pt-28">
+      <div className="wrap grid gap-y-14 pb-24 pt-20 md:grid-cols-12 md:pt-28">
         <div className="md:col-span-6">
           <Fold as="div" className="fold-turn w-fit"><div className="fold-plane"><Monogram className="h-20 w-auto md:h-28" title="AAKANSHA monogram" /></div></Fold>
           <Wordmark className="mt-8 block text-[26px]" />
