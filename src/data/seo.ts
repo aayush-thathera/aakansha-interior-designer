@@ -16,7 +16,7 @@ const crumbs = (...c: [string, string][]) => ({ '@type': 'BreadcrumbList', itemL
 const fixed: Record<string, [string, string, boolean?]> = {
   '/': ['Aakansha Interiors | Interior Designer Jaipur, Bhilwara', 'Aakansha is an interior designer for homes, villas and modular kitchens in Jaipur and Bhilwara, Rajasthan. See the studio’s approach and start on WhatsApp.'],
   '/studio': ['About Aakansha, Interior Designer | Studio', 'The thinking, materials and working process behind Aakansha’s interior design studio, for homes and villas in Jaipur.'],
-  '/projects': ['Interior Design Projects | Aakansha, Jaipur', 'Residences, villas, apartments, penthouses, private rooms and commercial interiors: the kinds of space Aakansha designs.'],
+  '/projects': ['Interior Design Projects | Aakansha, Jaipur', 'Interior designs by Aakansha in 3D: a villa with a pink stone hall, a taupe modular kitchen, bedrooms and living rooms.'],
   '/services': ['Interior Design Services in Jaipur | Aakansha', 'Full home interiors, villas, apartments, modular kitchens, bespoke furniture, shops, turnkey work and single consultations in Jaipur.'],
   '/contact': ['Contact Aakansha, Interior Designer | Jaipur, Bhilwara', 'Tell Aakansha about your home, villa, flat or shop. The form writes your enquiry and opens WhatsApp, ready to send.'],
   '/journal': ['Interior Design Ideas and Guides | Aakansha', `${articles.length} short, practical guides for Indian homes: kitchens, bedrooms, colour, lighting, materials, storage, budgets and more.`],
@@ -36,8 +36,10 @@ export function head(path: string, parts: Part[] | null = null): Head {
     return { title: a.title.length > 48 ? a.title : `${a.title} | Aakansha`, description, index: !away.has(a.slug), image: img, schema: [{ '@type': 'Article', headline: a.title, description, image: img, datePublished: '2026-12-27', author: person, publisher: { '@id': business['@id'] }, mainEntityOfPage: url(path) }, business, crumbs(['Journal', '/journal'], [a.title, path])] }
   }
   const p = section === 'projects' ? projects.find((x) => x.slug === slug) : undefined
-  // Sample projects stay out of Google until real ones replace them.
-  if (p) return { title: `${p.title}, ${p.category} | Aakansha`, description: p.overview, index: false, image: url(`/images/${p.cover.src}.webp`), schema: [] }
+  if (p) {
+    const img = url(`/images/${p.views[0].src}.webp`)
+    return { title: `${p.title} | Aakansha Interiors`, description: `${p.type} designed by Aakansha. ${p.line}`, index: true, image: img, schema: [{ '@type': 'CreativeWork', name: p.title, description: p.line, image: p.views.map((v) => url(`/images/${v.src}.webp`)), creator: person, url: url(path) }, business, crumbs(['Projects', '/projects'], [p.title, path])] }
+  }
   return { title: 'Page not found | Aakansha', description: '', index: false, image, schema: [] }
 }
 export const allPaths = [...Object.keys(fixed), ...localPages.map((l) => l.path), ...projects.map((p) => `/projects/${p.slug}`), ...articles.map((a) => `/journal/${a.slug}`)]

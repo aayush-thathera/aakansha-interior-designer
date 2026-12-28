@@ -16,7 +16,7 @@ npm run test:optional # analytics consent, with a fake service
 - **Contact details, social links, portrait, biography:** `src/data/site.ts`. Empty social links stay hidden.
 - **Projects:** `src/data/projects.ts`. **Rooms, services, materials, process, testimonials:** `src/data/content.ts`.
 - **Photographs:** list them in `tools/images.source.json`, then `node tools/images.mjs`. Sources and licences: `docs/IMAGE-CREDITS.md`.
-- When real projects go in, also remove the "Sample project" labels in `ProjectCard.tsx`, `ProjectDetail.tsx` and `Projects.tsx`.
+- **Aakansha's own designs:** put the pictures in `tools/studio`, then `node tools/studio.mjs`. Use the file name as `src` in `src/data/projects.ts`.
 
 ## Optional services (`.env.example`)
 - **Enquiries:** every contact route opens WhatsApp on the number in `src/data/site.ts` (`whatsapp`). The form writes the message; the visitor presses send in WhatsApp.
@@ -36,4 +36,4 @@ npm run test:optional # analytics consent, with a fake service
 - Live address: set once as `url` in `src/data/site.ts`. Titles, descriptions and structured data: `src/data/seo.ts`. Jaipur pages: `src/data/jaipur.ts`.
 - Articles: `src/content/journal/*.md`. Start each with `=== address | title | room`.
 - `npm run build` writes a finished HTML file for every address, `sitemap.xml` and `robots.txt`. `npm run test:seo` then checks them all.
-- Sample projects are marked noindex. When real projects replace them, change `index: false` in `src/data/seo.ts`.
+- Every project in `src/data/projects.ts` is offered to search engines.
