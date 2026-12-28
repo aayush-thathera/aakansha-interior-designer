@@ -1,10 +1,10 @@
 import type { ImageKey } from '../components/ui/Picture'
 
 export const spaces: { id: string; name: string; text: string; src: ImageKey; alt: string }[] = [
-  { id: 'living', name: 'Living rooms', text: 'Chairs close enough to talk without raising your voice.', src: 'sig-living', alt: 'Curved sofa in front of a slatted timber wall' },
-  { id: 'bedrooms', name: 'Bedrooms', text: 'A switch you can reach from bed, and a wardrobe that shuts.', src: 'sig-bedroom', alt: 'Bedroom with a low upholstered bed and lit glass wardrobe' },
-  { id: 'kitchens', name: 'Kitchens', text: 'Counter height set by the person who cooks most.', src: 'sig-kitchen', alt: 'Kitchen with a boldly veined marble island and oak parquet floor' },
-  { id: 'dining', name: 'Dining', text: 'One table, one good light above it, and room to push back a chair.', src: 'sig-dining', alt: 'Dining table with black chairs beside a wide window onto fields' },
+  { id: 'living', name: 'Living rooms', text: 'Chairs close enough to talk without raising your voice.', src: 'work-leaf', alt: 'Living room with a lit palm leaf wallpaper and a cream sofa' },
+  { id: 'bedrooms', name: 'Bedrooms', text: 'A switch you can reach from bed, and a wardrobe that shuts.', src: 'work-marble', alt: 'Bedroom with a lit marble-look panel and full-height wardrobes' },
+  { id: 'kitchens', name: 'Kitchens', text: 'Counter height set by the person who cooks most.', src: 'work-kitchen-2', alt: 'Taupe modular kitchen with a black sink and glass-fronted wall units' },
+  { id: 'dining', name: 'Dining', text: 'One table, one good light above it, and room to push back a chair.', src: 'work-dining', alt: 'Dining table for eight on patterned tiles beside a curved staircase' },
   { id: 'bathrooms', name: 'Bathrooms', text: 'Large stone pieces, few joints, a floor that dries.', src: 'sig-bath', alt: 'Stone vanity with two basins under warm concealed lighting' },
   { id: 'wardrobes', name: 'Walk-in wardrobes', text: 'Measured to what you own, lit so colours read true.', src: 'sig-wardrobe', alt: 'Walk-in wardrobe with a round mirror, sliding doors and glass-fronted hanging space' },
 ]

@@ -49,5 +49,5 @@ async function desktop() {
   for (let i = 0; i < 6; i++) { await nav.getByRole('link', { name: 'Contact' }).click(); await p.waitForTimeout(500); mem.push(await heap()); await nav.getByRole('link', { name: 'Home' }).click(); await p.waitForSelector('canvas'); await p.waitForTimeout(1600) }
   console.log('memory after leaving the 3D page six times (MB)', JSON.stringify(mem)); await c.close()
 }
-await desktop(); await phone('phone home', '/', 4, 3); await phone('slow phone home', '/', 6, 1); await phone('phone project', '/projects/contemporary-villas', 4, 1)
+await desktop(); await phone('phone home', '/', 4, 3); await phone('slow phone home', '/', 6, 1); await phone('phone project', '/projects/pink-stone-villa', 4, 1)
 await b.close()

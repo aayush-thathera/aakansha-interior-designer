@@ -26,7 +26,7 @@ export const localPages: LocalPage[] = [
     path: '/modular-kitchen-jaipur', label: 'Modular kitchen in Jaipur', topic: 'kitchens',
     title: 'Modular Kitchen in Jaipur: Design and Price Guide', description: 'Modular kitchen design in Jaipur: straight, L, U, parallel and island layouts, the right heights and materials, and what decides the price.',
     h1: 'Modular kitchen in Jaipur', lead: 'A kitchen measured to your walls and your height, in materials that can take heat, oil and hard water.', ask: 'a modular kitchen in Jaipur',
-    image: { src: 'svc-kitchen', alt: 'Timber kitchen with a marble splashback' },
+    image: { src: 'work-kitchen-2', alt: 'L-shaped counter with a black sink, taupe cabinets and glass-fronted wall units' },
     parts: [
       { h: 'Choose the layout by the room', p: ['The room usually decides the layout. Measure it before you fall for a photograph.'], list: ['Straight: one wall, for studios and open rooms', 'L-shaped: one corner, comfortable in most flats', 'Parallel: two runs with about 100 to 120 cm between them', 'U-shaped: the most counter, for rooms at least 240 cm wide', 'Island: only when 90 cm or more stays free on every side'] },
       { h: 'Materials for a Jaipur kitchen', p: ['Water in many parts of the city is hard. It leaves white marks on dark, polished counters and on black taps, so lighter stone and brushed fittings look clean for longer.', 'Granite and quartz both suit daily Indian cooking. Marble is beautiful but stains with haldi and lemon; keep it for the splashback or a baking corner. Under the sink, ask for boiling-water-proof plywood.'] },
@@ -43,7 +43,7 @@ export const localPages: LocalPage[] = [
     path: '/villa-interior-design-jaipur', label: 'Villa interiors in Jaipur', topic: 'villas-and-shops',
     title: 'Villa Interior Designer in Jaipur | Aakansha', description: 'Villa and independent house interiors in Jaipur. Stairs, double-height rooms, courtyards, stone, lighting and furniture planned as one home.',
     h1: 'Villa interior design in Jaipur', lead: 'A large house needs a few strong ideas, carried through from the gate to the terrace.', ask: 'villa interior design in Jaipur',
-    image: { src: 'villa-wide', alt: 'Villa living room with several sofas' },
+    image: { src: 'work-hall', alt: 'Double-height hall with pink stone columns, carved railings, a ring chandelier and pale sofas' },
     parts: [
       { h: 'One house, not ten rooms', p: ['Villas go wrong when each room is designed on its own. We fix the shared things first: one main floor stone, two timbers, one metal and a family of wall colours. Rooms can then have their own character and still belong together.'] },
       { h: 'Use what the old houses knew', p: ['Jaipur’s havelis stayed comfortable with courtyards, deep openings, screens and high ceilings. A new villa can borrow the same thinking.'], list: ['A shaded court or verandah between the garden and the living room', 'Jali screens where you need air and privacy together', 'Lighter colours high up, darker stone near the floor', 'Planting on the west side to soften the evening sun'] },
@@ -129,7 +129,7 @@ export const localPages: LocalPage[] = [
     path: '/modular-kitchen-bhilwara', label: 'Modular kitchen in Bhilwara', topic: 'kitchens', city: 'Bhilwara',
     title: 'Modular Kitchen in Bhilwara | Design by Aakansha', description: 'Modular kitchen design in Bhilwara for large family kitchens: layouts, granite counters, storage for grains and steel, wash areas and what to ask a carpenter.',
     h1: 'Modular kitchen in Bhilwara', lead: 'For families who cook fresh twice a day, store grain by the sack and still want a clear counter.', ask: 'a modular kitchen in Bhilwara',
-    image: { src: 'sig-kitchen', alt: 'Kitchen with a veined marble island' },
+    image: { src: 'work-kitchen-1', alt: 'Taupe modular kitchen with a hob between two windows, a chimney and a lit marble-look wall' },
     parts: [
       { h: 'Begin with how much you store', p: ['A year’s wheat, papad, pickle jars and the big vessels for functions need a real place. If nobody asks about them, they end up on the counter.'], list: ['A ventilated store or tall unit for grain drums', 'One deep drawer for tava, kadhai and cooker', 'A high shelf for vessels used twice a year', 'A stone slab near the floor for a heavy grinder'] },
       { h: 'Two people, one kitchen', p: ['In a joint family two or three people cook together. Keep 4 feet between counters, and place the sink away from the hob so the person washing is not in the way of the person making rotis.'] },
@@ -219,7 +219,7 @@ export const localPages: LocalPage[] = [
     path: '/aakansha-interiors', label: 'Aakansha Interiors', topic: 'planning-and-budget', guide: true,
     title: 'Aakansha Interiors | Jaipur and Bhilwara', description: 'Aakansha Interiors is the interior design studio of Aakansha, for homes, villas, kitchens and shops in Jaipur and Bhilwara. This is the official website.',
     h1: 'Aakansha Interiors', lead: 'The interior design studio of Aakansha, working in Jaipur and Bhilwara. This is the official website.', ask: 'a project with Aakansha Interiors',
-    image: { src: 'studio', alt: 'Spiral stone stair seen from above, lit along its edge' },
+    image: { src: 'work-dining', alt: 'Dining table for eight on patterned tiles beside a curved staircase, under a balcony with pink railings' },
     parts: [
       { h: 'What the studio does', p: ['Aakansha Interiors plans rooms from the inside out: how you move, what you store and where the light falls. Colours and furniture follow.'], list: ['Homes, flats and villas', 'Modular kitchens and wardrobes', 'Shops, showrooms and offices', 'Single rooms and one-time advice on a plan'] },
       { h: 'Where we work', p: ['Jaipur and Bhilwara, both in Rajasthan. If your home is in another town, send a message first and ask. The answer depends on the size of the work and the travel.'] },
@@ -235,7 +235,7 @@ export const localPages: LocalPage[] = [
     path: '/aakansha-interiors-bhilwara', label: 'Aakansha Interiors Bhilwara', topic: 'planning-and-budget', city: 'Bhilwara',
     title: 'Aakansha Interiors Bhilwara | Homes and Shops', description: 'Aakansha Interiors in Bhilwara: family houses, flats, modular kitchens and cloth showrooms. See what we take on here, how visits work and what to send first.',
     h1: 'Aakansha Interiors, Bhilwara', lead: 'Interior design for Bhilwara’s family houses, flats and cloth showrooms, by the studio of Aakansha.', ask: 'a project with Aakansha Interiors in Bhilwara',
-    image: { src: 'about', alt: 'Vaulted ceiling in warm light' },
+    image: { src: 'work-leaf', alt: 'Living room with a lit palm leaf wallpaper, cream sofa, marble-top dining table and wall-mounted television' },
     parts: [
       { h: 'What people in Bhilwara can ask us for', p: ['A complete house, or only the part that is troubling you.'], list: ['A new house, planned while the walls are still going up', 'A kitchen or a set of wardrobes in a home you already live in', 'A showroom or office for a textile business', 'A second opinion on a plan from your builder'] },
       { h: 'Call before the wiring starts', p: ['On an independent house the owner, the contractor and the electrician often decide things on the same morning. Mark the beds, the television and the kitchen counter on the plan before that day. Switches and drains then land in the right place, and nobody has to cut fresh plaster.'] },
@@ -251,7 +251,7 @@ export const localPages: LocalPage[] = [
     path: '/aakansha-interiors-jaipur', label: 'Aakansha Interiors Jaipur', topic: 'planning-and-budget',
     title: 'Aakansha Interiors Jaipur | Flats, Villas, Kitchens', description: 'Aakansha Interiors in Jaipur: flats, builder floors, villas, modular kitchens and offices. How we plan around society rules, old walls and your moving date.',
     h1: 'Aakansha Interiors, Jaipur', lead: 'Interior design for Jaipur’s flats, builder floors and villas, by the studio of Aakansha.', ask: 'a project with Aakansha Interiors in Jaipur',
-    image: { src: 'apt-cover', alt: 'Open-plan apartment with a marble island and pale oak floor' },
+    image: { src: 'work-stone', alt: 'Living room with a lit stone panel, brown corner sofa, green abstract painting and round white tables' },
     parts: [
       { h: 'Flats and builder floors', p: ['A new flat usually arrives with bare walls, one light point in the middle of each ceiling and very little storage. We begin with those gaps.'], list: ['Wardrobes and lofts measured to the real wall, not to the brochure', 'A kitchen planned around the sink, hob and fridge you will use', 'Light where you read, cook and dress', 'A place for shoes, the washing machine and the inverter'] },
       { h: 'Check the society rules first', p: ['Many apartment buildings fix the hours for drilling, the lift for material and a deposit before work starts. Ask the office for these in writing. A plan that ignores them can lose days in the very first week.'] },
@@ -283,7 +283,7 @@ export const localPages: LocalPage[] = [
     path: '/home-decoration', label: 'Home decoration', topic: 'colour',
     title: 'Home Decoration in Jaipur and Bhilwara | Aakansha', description: 'Home decoration without breaking walls: curtains, lamps, rugs, colour, art and plants for flats and houses in Jaipur and Bhilwara, and the order to buy them in.',
     h1: 'Home decoration in Jaipur and Bhilwara', lead: 'For homes that are already built and only need to feel finished. No broken walls and no dust.', ask: 'home decoration',
-    image: { src: 'res-1', alt: 'Quiet bedroom in soft daylight' },
+    image: { src: 'work-mural-2', alt: 'Side view of the bedroom with two lit wall niches, tall plants and layered curtains' },
     parts: [
       { h: 'Decoration or interior design?', p: ['Interior design changes walls, wiring and cabinets. Decoration works with what is there: cloth, light, colour, furniture and art. It takes days and not months, and most of it can move with you.'] },
       { h: 'Buy in this order', p: ['The big things set the mood. Small things cannot repair it.'], list: ['Curtains, hung high and wide', 'Two or three lamps with warm bulbs', 'A rug that reaches under the sofa', 'Paint on one wall', 'Art and plants at the end'] },
@@ -299,7 +299,7 @@ export const localPages: LocalPage[] = [
     path: '/villa-decoration', label: 'Villa decoration', topic: 'villas-and-shops',
     title: 'Villa Decoration Ideas for Rajasthan Homes | Aakansha', description: 'Villa decoration for large rooms: art size, rugs, lighting layers, double-height walls, courtyards and verandahs, planned for Rajasthan’s sun and dust.',
     h1: 'Villa decoration', lead: 'Big rooms swallow small things. Decorating a villa is mostly about getting the size right.', ask: 'villa decoration',
-    image: { src: 'villa-cover', alt: 'White contemporary villa with timber soffits reflected in a long pool' },
+    image: { src: 'work-jali', alt: 'Sitting room with a carved pink jali arch, lit wall niches and an L-shaped cream sofa' },
     parts: [
       { h: 'Think in large pieces', p: ['A painting that filled a flat wall looks like a stamp in a villa hall. Choose one large work over nine small frames, and a rug that holds every seat of the sofa group.'] },
       { h: 'The double-height wall', p: ['Most people leave it empty or cover all of it. Do neither. Stop the decoration at about 9 feet, where the eye rests, and let light wash the wall above.'], list: ['One tall textile or stone panel', 'A hanging light with its lowest point above 7 feet', 'A way to reach the bulbs and clean the glass'] },
