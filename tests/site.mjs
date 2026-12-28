@@ -10,7 +10,7 @@ const watch = (p) => {
   p.on('pageerror', (e) => problems.add('page error: ' + e.message.slice(0, 180)))
   p.on('response', (r) => { if (r.status() >= 400) problems.add(r.status() + ' ' + r.url()) })
 }
-const routes = ['/', '/studio', '/projects', '/services', '/contact', '/credits', '/journal', '/journal/2-bhk-interior-planning', '/journal/hall-design', '/interior-designer-jaipur', '/modular-kitchen-jaipur', '/villa-interior-design-jaipur', '/interior-design-cost-jaipur', '/office-interior-designer-jaipur', '/modular-wardrobe-jaipur', '/interior-designer-bhilwara', '/modular-kitchen-bhilwara', '/best-interior-designer-jaipur-bhilwara', '/best-interior-designer', '/best-interior-designer-in-bhilwara', '/best-interior-designer-in-jaipur', '/aakansha-interiors', '/aakansha-interiors-bhilwara', '/aakansha-interiors-jaipur', '/best-interiors-near-me', '/home-decoration', '/villa-decoration', ...['luxury-residences', 'contemporary-villas', 'modern-apartments', 'penthouse-interiors', 'private-spaces', 'commercial-interiors'].map((s) => '/projects/' + s)]
+const routes = ['/', '/studio', '/projects', '/services', '/contact', '/credits', '/journal', '/journal/2-bhk-interior-planning', '/journal/hall-design', '/interior-designer-jaipur', '/modular-kitchen-jaipur', '/villa-interior-design-jaipur', '/interior-design-cost-jaipur', '/office-interior-designer-jaipur', '/modular-wardrobe-jaipur', '/interior-designer-bhilwara', '/modular-kitchen-bhilwara', '/best-interior-designer-jaipur-bhilwara', '/best-interior-designer', '/best-interior-designer-in-bhilwara', '/best-interior-designer-in-jaipur', '/aakansha-interiors', '/aakansha-interiors-bhilwara', '/aakansha-interiors-jaipur', '/best-interiors-near-me', '/home-decoration', '/villa-decoration', ...['pink-stone-villa', 'taupe-modular-kitchen', 'botanical-bedroom', 'palm-leaf-living-room', 'marble-panel-bedroom', 'stone-panel-living-room'].map((s) => '/projects/' + s)]
 const crawl = async (p) => { await p.evaluate(async () => { for (let y = 0; y < document.documentElement.scrollHeight; y += innerHeight * 0.8) { scrollTo(0, y); await new Promise((r) => setTimeout(r, 60)) } }); await p.waitForTimeout(400) }
 
 async function layout(w) {
@@ -38,10 +38,10 @@ async function desktopFlow() {
     await p.locator('header nav[aria-label=Main]').getByRole('link', { name: n }).click(); await p.waitForURL(base + u); ok('nav ' + n, await p.locator('header nav[aria-label=Main] [aria-current=page]', { hasText: n }).waitFor({ timeout: 3000 }).then(() => true, () => false))
   }
   await p.getByRole('link', { name: 'Explore Our Work' }).click(); await p.waitForURL('**/projects'); ok('hero main action', true)
-  await p.getByRole('button', { name: 'Commercial' }).click(); await p.waitForTimeout(200); ok('project filter', (await p.locator('article').count()) === 1)
-  await p.locator('article a').first().click(); await p.waitForURL('**/projects/commercial-interiors'); ok('project opens at top', (await p.waitForTimeout(700), await p.evaluate(() => scrollY)) === 0)
+  await p.getByRole('button', { name: 'Kitchens' }).click(); await p.waitForTimeout(200); ok('project filter', (await p.locator('article').count()) === 1)
+  await p.locator('article a').first().click(); await p.waitForURL('**/projects/taupe-modular-kitchen'); ok('project opens at top', (await p.waitForTimeout(700), await p.evaluate(() => scrollY)) === 0)
   await p.getByRole('button', { name: /Enlarge/ }).first().click(); await p.keyboard.press('ArrowRight')
-  ok('gallery opens and steps', (await p.locator('dialog[open]').innerText()).includes('3 of 4')); await p.keyboard.press('Escape'); ok('gallery closes on Escape', !(await p.locator('dialog[open]').count()))
+  ok('gallery opens and steps', (await p.locator('dialog[open]').innerText()).includes('2 of 3')); await p.keyboard.press('Escape'); ok('gallery closes on Escape', !(await p.locator('dialog[open]').count()))
   await p.goBack(); await p.waitForURL('**/projects'); ok('browser back', true)
   await p.goto(base + '/#spaces'); await p.goto(base)
   await p.getByRole('tab', { name: 'Living rooms' }).focus(); await p.keyboard.press('ArrowDown'); await p.waitForTimeout(1200)

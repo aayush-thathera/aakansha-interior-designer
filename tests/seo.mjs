@@ -17,5 +17,5 @@ for (const p of paths) {
   for (const [, l] of h.matchAll(/<a [^>]*href="(\/[^"#?]*)/g)) { if (!fs.existsSync(l === '/' ? 'dist/index.html' : `dist${l}.html`)) say(p, 'broken link ' + l); if (l !== p) linked.set(l, (linked.get(l) ?? 0) + 1) }
 }
 for (const p of paths) if (!linked.get(p)) say(p, 'no page links here')
-if (!/noindex/.test(get('/404')) || !/noindex/.test(get('/projects/private-spaces'))) say('404 and samples', 'should be noindex')
+if (!/noindex/.test(get('/404'))) say('404', 'should be noindex')
 console.log(paths.length, 'pages read; fewest words', least, '; titles over 65 characters', longTitles, '; problems', bad.length); bad.slice(0, 12).forEach((x) => console.log(x)); if (bad.length) process.exitCode = 1

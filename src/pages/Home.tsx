@@ -36,12 +36,12 @@ export default function Home() {
           <Link to="/projects" viewTransition className="link"><span>View all projects</span></Link>
         </div>
         <div className="mt-12 grid gap-x-10 gap-y-16 md:grid-cols-12 lg:mt-16 lg:gap-y-28">
-          <ProjectCard project={b} className="md:col-span-8" ratio="aspect-[3/2]" sizes="(min-width: 768px) 62vw, 100vw" />
-          <ProjectCard project={a} className="md:col-span-4 md:mt-32" ratio="aspect-[4/5]" sizes="(min-width: 768px) 30vw, 100vw" />
-          <ProjectCard project={e} className="md:col-span-5" ratio="aspect-[4/5]" sizes="(min-width: 768px) 38vw, 100vw" />
-          <ProjectCard project={c} className="md:col-span-7 md:mt-24" ratio="aspect-[16/10]" sizes="(min-width: 768px) 54vw, 100vw" />
-          <ProjectCard project={d} className="md:col-span-7 md:col-start-1" ratio="aspect-[3/2]" sizes="(min-width: 768px) 54vw, 100vw" />
-          <ProjectCard project={f} className="md:col-span-5 md:-mt-16" ratio="aspect-[4/5]" sizes="(min-width: 768px) 38vw, 100vw" />
+          <ProjectCard project={a} className="md:col-span-8" ratio="aspect-[4/3]" sizes="(min-width: 768px) 62vw, 100vw" />
+          <ProjectCard project={b} className="md:col-span-4 md:mt-32" ratio="aspect-[4/3]" sizes="(min-width: 768px) 30vw, 100vw" />
+          <ProjectCard project={c} className="md:col-span-5" ratio="aspect-[4/3]" sizes="(min-width: 768px) 38vw, 100vw" />
+          <ProjectCard project={d} className="md:col-span-7 md:mt-24" ratio="aspect-[4/3]" sizes="(min-width: 768px) 54vw, 100vw" />
+          <ProjectCard project={e} className="md:col-span-7" ratio="aspect-[4/3]" sizes="(min-width: 768px) 54vw, 100vw" />
+          <ProjectCard project={f} className="md:col-span-5 md:mt-24" ratio="aspect-[4/3]" sizes="(min-width: 768px) 38vw, 100vw" />
         </div>
       </section>
       <SignatureSpaces />
