@@ -178,6 +178,38 @@ export const localPages: LocalPage[] = [
     ],
   },
   {
+    path: '/aakansha-interiors-bhilwara', label: 'Aakansha Interiors Bhilwara', topic: 'planning-and-budget', city: 'Bhilwara',
+    title: 'Aakansha Interiors Bhilwara | Homes and Shops', description: 'Aakansha Interiors in Bhilwara: family houses, flats, modular kitchens and cloth showrooms. See what we take on here, how visits work and what to send first.',
+    h1: 'Aakansha Interiors, Bhilwara', lead: 'Interior design for Bhilwara’s family houses, flats and cloth showrooms, by the studio of Aakansha.', ask: 'a project with Aakansha Interiors in Bhilwara',
+    image: { src: 'about', alt: 'Vaulted ceiling in warm light' },
+    parts: [
+      { h: 'What people in Bhilwara can ask us for', p: ['A complete house, or only the part that is troubling you.'], list: ['A new house, planned while the walls are still going up', 'A kitchen or a set of wardrobes in a home you already live in', 'A showroom or office for a textile business', 'A second opinion on a plan from your builder'] },
+      { h: 'Call before the wiring starts', p: ['On an independent house the owner, the contractor and the electrician often decide things on the same morning. Mark the beds, the television and the kitchen counter on the plan before that day. Switches and drains then land in the right place, and nobody has to cut fresh plaster.'] },
+      { h: 'How a Bhilwara project runs', p: ['The plan, layouts and colours are settled on WhatsApp and by video. Visits are agreed before the work begins, with their number and cost written in the scope. Your own contractor and carpenter can build from the drawings.'] },
+      { h: 'Summer, dust and hard water', p: ['Three things wear out a house here. Keep dark polished floors away from the main door, because they show every footprint. Choose taps and shower glass that are easy to wipe, since hard water leaves white marks. Shade west windows from the outside if you can.'] },
+    ],
+    faq: [
+      ['Is this the same studio as Aakansha Interiors in Jaipur?', 'Yes. It is one studio with one WhatsApp number, 81144 94117, and it takes work in both cities.'],
+      ['Do you work in towns near Bhilwara?', 'Send the name of the town and the size of the work. We will tell you if the travel makes sense before you spend anything.'],
+    ],
+  },
+  {
+    path: '/aakansha-interiors-jaipur', label: 'Aakansha Interiors Jaipur', topic: 'planning-and-budget',
+    title: 'Aakansha Interiors Jaipur | Flats, Villas, Kitchens', description: 'Aakansha Interiors in Jaipur: flats, builder floors, villas, modular kitchens and offices. How we plan around society rules, old walls and your moving date.',
+    h1: 'Aakansha Interiors, Jaipur', lead: 'Interior design for Jaipur’s flats, builder floors and villas, by the studio of Aakansha.', ask: 'a project with Aakansha Interiors in Jaipur',
+    image: { src: 'apt-cover', alt: 'Open-plan apartment with a marble island and pale oak floor' },
+    parts: [
+      { h: 'Flats and builder floors', p: ['A new flat usually arrives with bare walls, one light point in the middle of each ceiling and very little storage. We begin with those gaps.'], list: ['Wardrobes and lofts measured to the real wall, not to the brochure', 'A kitchen planned around the sink, hob and fridge you will use', 'Light where you read, cook and dress', 'A place for shoes, the washing machine and the inverter'] },
+      { h: 'Check the society rules first', p: ['Many apartment buildings fix the hours for drilling, the lift for material and a deposit before work starts. Ask the office for these in writing. A plan that ignores them can lose days in the very first week.'] },
+      { h: 'Older houses in the city', p: ['Thick walls, high ceilings and small windows are worth keeping. We look for damp and old wiring before choosing a single colour, then use pale walls and lamps at eye level to bring the light down to where people sit.'] },
+      { h: 'Tell us your moving date', p: ['Work backwards from the day you want to sleep there. Drawings come first, then civil and electrical work, then cabinets, paint and curtains. If the date is too close, we will say which rooms can be ready and which should wait.'] },
+    ],
+    faq: [
+      ['How do I know I am talking to the right Aakansha Interiors in Jaipur?', 'Other businesses in the city have similar names. Ours uses one WhatsApp number, 81144 94117, and every button on this website opens that chat.'],
+      ['Do you also work outside Jaipur?', 'Yes, in Bhilwara. That city has its own page on this website.'],
+    ],
+  },
+  {
     path: '/best-interiors-near-me', label: 'Best interiors near me', topic: 'planning-and-budget', guide: true,
     title: 'Best Interiors Near Me in Jaipur and Bhilwara | Aakansha', description: 'Searching for the best interiors near me in Jaipur or Bhilwara? See when a nearby designer matters, what can be done on WhatsApp and what to ask first.',
     h1: 'Best interiors near me, in Jaipur and Bhilwara', lead: 'A nearby designer helps on some days and makes no difference on others. Here is how to tell.', ask: 'an interior designer near my area',
