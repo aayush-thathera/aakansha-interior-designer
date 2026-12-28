@@ -13,6 +13,11 @@
       "permanent": true
     },
     {
+      "source": "/projects/:old(luxury-residences|contemporary-villas|modern-apartments|penthouse-interiors|private-spaces|commercial-interiors)",
+      "destination": "/projects",
+      "permanent": true
+    },
+    {
       "source": "/(.*)",
       "has": [
         {
