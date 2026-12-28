@@ -10,7 +10,7 @@ const watch = (p) => {
   p.on('pageerror', (e) => problems.add('page error: ' + e.message.slice(0, 180)))
   p.on('response', (r) => { if (r.status() >= 400) problems.add(r.status() + ' ' + r.url()) })
 }
-const routes = ['/', '/studio', '/projects', '/services', '/contact', '/credits', '/journal', '/journal/2-bhk-interior-planning', '/journal/hall-design', '/interior-designer-jaipur', '/modular-kitchen-jaipur', '/villa-interior-design-jaipur', '/interior-design-cost-jaipur', '/office-interior-designer-jaipur', '/modular-wardrobe-jaipur', '/interior-designer-bhilwara', '/modular-kitchen-bhilwara', '/best-interior-designer-jaipur-bhilwara', '/aakansha-interiors', '/aakansha-interiors-bhilwara', '/aakansha-interiors-jaipur', '/best-interiors-near-me', '/home-decoration', '/villa-decoration', ...['luxury-residences', 'contemporary-villas', 'modern-apartments', 'penthouse-interiors', 'private-spaces', 'commercial-interiors'].map((s) => '/projects/' + s)]
+const routes = ['/', '/studio', '/projects', '/services', '/contact', '/credits', '/journal', '/journal/2-bhk-interior-planning', '/journal/hall-design', '/interior-designer-jaipur', '/modular-kitchen-jaipur', '/villa-interior-design-jaipur', '/interior-design-cost-jaipur', '/office-interior-designer-jaipur', '/modular-wardrobe-jaipur', '/interior-designer-bhilwara', '/modular-kitchen-bhilwara', '/best-interior-designer-jaipur-bhilwara', '/best-interior-designer', '/best-interior-designer-in-bhilwara', '/best-interior-designer-in-jaipur', '/aakansha-interiors', '/aakansha-interiors-bhilwara', '/aakansha-interiors-jaipur', '/best-interiors-near-me', '/home-decoration', '/villa-decoration', ...['luxury-residences', 'contemporary-villas', 'modern-apartments', 'penthouse-interiors', 'private-spaces', 'commercial-interiors'].map((s) => '/projects/' + s)]
 const crawl = async (p) => { await p.evaluate(async () => { for (let y = 0; y < document.documentElement.scrollHeight; y += innerHeight * 0.8) { scrollTo(0, y); await new Promise((r) => setTimeout(r, 60)) } }); await p.waitForTimeout(400) }
 
 async function layout(w) {
@@ -25,9 +25,9 @@ async function layout(w) {
       const small = [...document.querySelectorAll('a,button,select,input')].filter((e) => { const b = e.getBoundingClientRect(); return b.width && b.height && !e.closest('dialog,.skip,p') && b.height < 43 && !e.className.includes?.('fixed') }).map((e) => (e.getAttribute('aria-label') || e.textContent).slice(0, 30))
       const imgs = [...document.images].filter((i) => i.getBoundingClientRect().width && !(i.complete && i.naturalWidth)).map((i) => i.currentSrc || i.src)
       const ids = [...document.querySelectorAll('[id]')].map((e) => e.id)
-      return { over: document.documentElement.scrollWidth - innerWidth, small, imgs, h1: document.querySelectorAll('h1').length, noalt: document.querySelectorAll('img:not([alt])').length, dup: ids.filter((x, i) => ids.indexOf(x) !== i), title: document.title }
+      return { over: document.documentElement.scrollWidth - innerWidth, small, imgs, h1: document.querySelectorAll('h1').length, noalt: document.querySelectorAll('img:not([alt])').length, dup: ids.filter((x, i) => ids.indexOf(x) !== i), title: document.title, wa: document.querySelectorAll('a.whatsapp[href^="https://wa.me/918114494117?"]').length }
     })
-    ok(`${w} ${r} layout`, s.over <= 0 && !s.imgs.length && s.h1 === 1 && !s.noalt && !s.dup.length && (!phone || r === '/credits' || !s.small.length), JSON.stringify({ over: s.over, img: s.imgs.slice(0, 2), h1: s.h1, small: s.small.slice(0, 4), dup: s.dup }))
+    ok(`${w} ${r} layout`, s.over <= 0 && !s.imgs.length && s.h1 === 1 && s.wa === 1 && !s.noalt && !s.dup.length && (!phone || r === '/credits' || !s.small.length), JSON.stringify({ over: s.over, img: s.imgs.slice(0, 2), h1: s.h1, small: s.small.slice(0, 4), dup: s.dup }))
   }
   await c.close()
 }
@@ -59,6 +59,12 @@ async function phoneFlow() {
   await p.goto(base); await p.waitForTimeout(3200)
   ok('phone downloads no 3D', !urls.some((u) => /salon\.glb|SalonScene|light-sun/.test(u)) && !(await p.locator('canvas').count()))
   await p.getByRole('button', { name: 'Evening' }).tap(); ok('phone light control', (await p.getByRole('button', { name: 'Evening' }).getAttribute('aria-pressed')) === 'true')
+  const float = p.getByRole('link', { name: 'Chat on WhatsApp' }), at = await float.boundingBox()
+  ok('WhatsApp button in the bottom right corner', at.x + at.width > 390 - 30 && at.x + at.width <= 390 && at.y > 600 && at.height >= 44, JSON.stringify(at))
+  const lamps = await p.getByRole('button', { name: /^Lamps/ }).boundingBox()
+  ok('WhatsApp button does not cover the light controls', lamps.x + lamps.width <= at.x || lamps.y + lamps.height <= at.y || lamps.y >= at.y + at.height, JSON.stringify([lamps, at]))
+  const [chat] = await Promise.all([c.waitForEvent('page'), c.route('https://wa.me/**', (r) => r.fulfill({ status: 200, contentType: 'text/html', body: 'ok' })).then(() => float.tap())])
+  await chat.waitForURL('https://wa.me/**'); ok('WhatsApp button opens the chat', chat.url().startsWith('https://wa.me/918114494117?text=')); await chat.close()
   await p.getByRole('button', { name: 'Open menu' }).tap(); await p.waitForTimeout(300); ok('menu opens', await p.locator('dialog[open]').isVisible())
   const wa = await p.locator('dialog[open] a', { hasText: 'WhatsApp' }).getAttribute('href'); ok('WhatsApp link', wa.startsWith('https://wa.me/918114494117?') && wa.includes('text='), wa.slice(0, 50))
   await p.locator('dialog[open]').getByRole('link', { name: 'Contact' }).tap(); await p.waitForURL('**/contact'); await p.waitForTimeout(400); ok('menu closes after choosing', !(await p.locator('dialog[open]').count()))
