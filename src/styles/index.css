@@ -126,6 +126,10 @@
   ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
 }
 
+.footer-group summary { list-style: none; }
+.footer-group summary::-webkit-details-marker { display: none; }
+.footer-group summary::after { content: '+'; font-size: 22px; line-height: 1; }
+.footer-group[open] summary::after { content: '\2212'; }
 .whatsapp { border-radius: 50%; box-shadow: 0 0 0 1px rgb(255 255 255 / 0.28), 0 10px 28px rgb(20 17 14 / 0.28); transition: transform 180ms var(--ease-out); }
 .whatsapp:active { transform: scale(0.96); }
 .whatsapp:focus-visible { outline: 3px solid var(--color-light); outline-offset: 0; box-shadow: 0 0 0 6px var(--color-espresso); }
