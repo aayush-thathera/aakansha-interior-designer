@@ -1,7 +1,10 @@
 import type { ImageKey } from '../components/ui/Picture'
+import { roomPages } from './rooms'
 /** Local pages, for Jaipur unless `city` says otherwise. Say only what is true of homes there in general; add real local projects here once there are some. */
 export interface LocalPage {
   path: string; label: string; title: string; description: string; h1: string; lead: string; ask: string; topic: string; city?: 'Bhilwara'; guide?: true
+  /** Slugs from projects.ts to show on the page. */
+  work?: string[]
   image: { src: ImageKey; alt: string }; parts: { h: string; p: string[]; list?: string[] }[]; faq: [string, string][]
 }
 export const localPages: LocalPage[] = [
@@ -311,4 +314,12 @@ export const localPages: LocalPage[] = [
       ['Should every room match?', 'Repeat two materials through the house, such as one wood and one stone. Let the colours change from room to room.'],
     ],
   },
+  ...roomPages,
+]
+
+/** The same pages in three lists, for the footer. */
+export const pageGroups = [
+  { name: 'Jaipur', pages: localPages.filter((l) => l.path.endsWith('-jaipur')) },
+  { name: 'Bhilwara', pages: localPages.filter((l) => l.city === 'Bhilwara') },
+  { name: 'Guides and more', pages: localPages.filter((l) => !l.city && !l.path.endsWith('-jaipur')) },
 ]

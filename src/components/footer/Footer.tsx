@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { localPages } from '../../data/jaipur'
+import { pageGroups } from '../../data/jaipur'
 import { nav, site, whatsappUrl } from '../../data/site'
 import { track } from '../../utils/analytics'
 import { Monogram, Wordmark } from '../ui/Monogram'
@@ -30,8 +30,15 @@ export function Footer() {
         </nav>
         <div className="md:col-span-3">
           <ContactLinks place="footer" />
-          <ul>{localPages.map((l) => <li key={l.path}><Link className="navlink inline-flex min-h-12 items-center" to={l.path} viewTransition><span>{l.label}</span></Link></li>)}</ul>
         </div>
+        <nav aria-label="Pages by city" className="grid gap-x-10 md:col-span-12 md:grid-cols-3">
+          {pageGroups.map((g) => (
+            <details key={g.name} className="footer-group border-t rule">
+              <summary className="flex min-h-14 cursor-pointer items-center justify-between">{g.name}</summary>
+              <ul className="pb-6">{g.pages.map((l) => <li key={l.path}><Link className="navlink inline-flex min-h-12 items-center" to={l.path} viewTransition><span>{l.label}</span></Link></li>)}</ul>
+            </details>
+          ))}
+        </nav>
         <div className="small muted flex flex-wrap justify-between gap-x-8 border-t rule pt-4 md:col-span-12">
           <p className="py-3">© {new Date().getFullYear()} AAKANSHA</p>
           <Link className="link" to="/credits" viewTransition><span>Image credits and privacy</span></Link>
