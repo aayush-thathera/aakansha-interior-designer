@@ -3,6 +3,7 @@ import { Outlet, ScrollRestoration, useLocation, type RouteObject } from 'react-
 import { Header } from './components/navigation/Header'
 import { Footer } from './components/footer/Footer'
 import { Consent } from './components/ui/Consent'
+import { WhatsAppButton } from './components/ui/WhatsAppButton'
 import { page } from './utils/analytics'
 import { articleBySlug, readArticle } from './data/journal'
 import { localPages } from './data/jaipur'
@@ -29,6 +30,7 @@ function Layout() {
       <Header />
       <main id="main" tabIndex={-1} className="outline-none"><Outlet /></main>
       <Footer />
+      <WhatsAppButton />
       <Consent />
       <ScrollRestoration />
     </>

@@ -86,7 +86,7 @@ export function Hero() {
             <Link to="/studio" viewTransition className="link"><span>Discover Our Philosophy</span></Link>
           </div>
         </div>
-        <div className="small mt-6 flex items-center justify-between gap-6 md:mt-12">
+        <div className="small mt-6 flex items-center justify-between gap-6 max-md:mb-14 md:mt-12 md:pr-16">
           <a href="#intro" className="pointer-events-auto flex min-h-12 items-center gap-3"><span className="scroll-cue" aria-hidden />Scroll</a>
           <p className="ml-auto hidden lg:block" aria-hidden>{material}</p>
           <div role="group" aria-label="Light in the room" className="pointer-events-auto flex">
