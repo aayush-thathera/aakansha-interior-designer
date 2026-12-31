@@ -198,4 +198,23 @@ export const roomPages: LocalPage[] = [
       ['Are the projects on this website real homes?', 'They are Aakansha’s own designs, shown as 3D views. Each one is labelled that way.'],
     ],
   },
+  {
+    path: '/interior-designer', label: 'Interior designer', topic: 'planning-and-budget', work: ['pink-stone-villa', 'palm-leaf-living-room'],
+    title: 'Interior Designer for Homes and Shops | Aakansha', description: 'Aakansha is an interior designer working in Jaipur and Bhilwara. What she plans, what you receive, when to call and how to start with one photo on WhatsApp.',
+    h1: 'Interior designer for homes and shops', lead: 'Aakansha plans rooms in Jaipur and Bhilwara, from a single bedroom to a whole house.', ask: 'interior design for my space',
+    image: { src: 'work-mural-1', alt: 'Bedroom with a lit botanical wallpaper panel, rust headboard, two armchairs and a round rug' },
+    parts: [
+      { h: 'What an interior designer decides', p: ['Most of the work is invisible in a photograph. It is the reason you can open the fridge while someone else is at the sink.'], list: ['Where each piece of furniture stands, and the walking space around it', 'Which switch controls which light, and where your hand finds it', 'How much storage you need and what goes inside', 'Which materials meet, and how the edge between them is finished'] },
+      { h: 'Designer, decorator or architect?', p: ['An architect plans the building: walls, stairs, structure. An interior designer plans how you live inside it, down to the sockets and shelves. A decorator works with what is already there, using colour, fabric, furniture and art. If walls are moving, begin with the architect. If the house is sound but awkward to live in, begin here.'] },
+      { h: 'What you should have in your hand', p: ['By the time the carpenter starts, these should be on paper. Without them, he has to guess.'], list: ['A furniture layout with sizes', 'Lighting and switch positions', '3D views of the main rooms', 'Drawings for the kitchen, wardrobes and other fitted pieces', 'A list of materials and colours'] },
+      { h: 'One room is a fair place to start', p: ['You do not have to hand over the whole house. Choose the room that annoys you every day. It is a smaller cost, and you learn how the designer listens before you trust them with the rest.'] },
+      { h: 'Send this first', p: ['A photo from the doorway, the rough size of the room and one sentence about what is not working. That is enough for a useful first conversation on WhatsApp.'] },
+    ],
+    faq: [
+      ['What does an interior designer charge?', 'It depends on the size of the space, the number of rooms and whether site visits are included. Ask for the scope and the fee in writing before drawings begin.'],
+      ['Can a designer use the furniture I already own?', 'Yes. Measure the pieces you want to keep and send the sizes at the start, so the plan is drawn around them.'],
+      ['Where does Aakansha work?', 'In Jaipur and Bhilwara, on homes, kitchens, shops and offices.'],
+      ['When is it too late to call a designer?', 'Rarely. Before wiring is best, but colour, lighting, storage and furniture can still be improved in a finished home.'],
+    ],
+  },
 ]
